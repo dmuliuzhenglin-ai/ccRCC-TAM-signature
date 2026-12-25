@@ -204,7 +204,7 @@
 
 ## Declarations status
 
-- Author contributions: Z.L., K.Y. and D.W. — Methodology, Validation, Investigation, Formal analysis, Data curation, Writing – review & editing (Z.L. also Writing – original draft); Y.M. — Investigation, Data curation, Writing – review & editing; J.Y. — Conceptualization, Resources, Supervision, Project administration.
+- Author contributions: Z.L., K.Y. and D.W. — Methodology, Validation, Investigation, Formal analysis, Data curation, Writing – review & editing (Z.L. also Writing – original draft; D.W. also Resources and Supervision as co-corresponding author); Y.M. — Investigation, Data curation, Writing – review & editing; J.Y. — Conceptualization, Resources, Supervision, Project administration.
 - Conflicts of interest: none declared.
 - Funding: no specific funding received from public, commercial, or not-for-profit agencies.
 - Ethics: public de-identified data only; IRB approval not required; informed consent not sought.

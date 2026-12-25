@@ -6,15 +6,15 @@
 
 **Manuscript title:** Single-cell-anchored immunosuppressive tumor-associated macrophage signature retaining a cuproptosis marker (DLAT) predicts prognosis in clear cell renal cell carcinoma
 
-**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Dong Wang¹,†, Yuru Min¹, and Jian Yin¹,*
+**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Dong Wang¹,†,*, Yuru Min¹, and Jian Yin¹,*
 
-† Co-first authors who contributed equally. * Corresponding author.
+† Co-first authors who contributed equally. * Corresponding authors: Dong Wang (co-corresponding; also co-first) and Jian Yin (senior/lead).
 
 **Affiliation:** ¹ Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China
 
-**Corresponding author:** Jian Yin, MD, Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: jyin@dmu.edu.cn; Phone: +86 17709876333; ORCID: 0000-0002-5167-9821.
+**Corresponding authors:** Dong Wang, MD (co-corresponding; also co-first), Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: surgeonwd@sina.com; and Jian Yin, MD (senior/lead), Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: jyin@dmu.edu.cn; Phone: +86 17709876333; ORCID: 0000-0002-5167-9821.
 
-**Co-first authors:** Zhenglin Liu (ORCID: 0009-0009-1964-8337; e-mail: liuzl02@dmu.edu.cn), Kang Yang (e-mail: dmu_yk@126.com) and Dong Wang (e-mail: surgeonwd@sina.com) contributed equally to this work. Zhenglin Liu is the submission contact.
+**Co-first authors:** Zhenglin Liu (ORCID: 0009-0009-1964-8337; e-mail: liuzl02@dmu.edu.cn), Kang Yang (e-mail: dmu_yk@126.com) and Dong Wang (e-mail: surgeonwd@sina.com) contributed equally to this work. Zhenglin Liu is the submission contact. Dong Wang is also a co-corresponding author.
 
 ---
 
