@@ -210,4 +210,4 @@
 - Ethics: public de-identified data only; IRB approval not required; informed consent not sought.
 - AI use: Doubao used for language polishing, descriptive drafting and response-template formatting; all AI-assisted text reviewed and verified by the authors.
 - Acknowledgements: Not applicable.
-- No repository URL or persistent archive DOI was created; scripts, intermediate tables and the fixed 12-gene signature formula are available from the corresponding author on reasonable request.
+- Code repository: https://github.com/dmuliuzhenglin-ai/ccRCC-TAM-signature (scripts, figures, intermediate tables and the fixed 12-gene signature formula); no persistent archive DOI is assigned; large derived R objects are available from the corresponding author on reasonable request.

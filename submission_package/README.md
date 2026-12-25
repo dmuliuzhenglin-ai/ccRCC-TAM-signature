@@ -41,7 +41,7 @@ Headline statistics (verified against the result tables and figures):
 - **Ethics:** The analysis used only publicly available, de-identified human data; no prospective recruitment, intervention or sample collection was performed. Institutional review board approval was not required, and informed consent was not sought because the analysis used publicly available, de-identified datasets.
 - **AI use:** Doubao (an AI language assistant) was used for language polishing, drafting of descriptive paragraphs, and formatting of response templates; all AI-assisted text was reviewed, revised and verified by the authors. No experimental or clinical data, statistical analyses, model-gene selection, figures or tables were AI-generated, and no references were AI-generated.
 - **Acknowledgements:** Not applicable.
-- **Code repository and persistent archive DOI:** Not created. The analysis scripts, intermediate tables and the fixed 12-gene signature formula are available from the corresponding author on reasonable request.
+- **Code repository:** The analysis scripts, figures, intermediate tables and the fixed 12-gene signature formula are openly available at https://github.com/dmuliuzhenglin-ai/ccRCC-TAM-signature. A persistent archive DOI is not assigned; large derived R objects are available from the corresponding author on reasonable request.
 
 Author names, single affiliation, first-author ORCID 0009-0009-1964-8337, submission contact liuzl02@dmu.edu.cn, and corresponding author Jian Yin's e-mail/phone/ORCID are finalized in the manuscript, cover letter and declarations.
 

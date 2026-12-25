@@ -2,7 +2,7 @@
 
 **Ethics approval:** This study analyzed only publicly available, de-identified human data; no prospective recruitment, intervention or sample collection was performed. Institutional review board approval was not required. Informed consent was not sought because the analysis used publicly available, de-identified datasets.
 
-**Data availability:** Single-cell data: GSE207493 and GSE159115 (GEO). Bulk data: TCGA-KIRC (UCSC Xena/GDC), E-MTAB-1980 (ArrayExpress), GSE29609 and GSE167573 (GEO). ICB data: Braun et al. 2020 supplementary workbook. The analysis scripts, intermediate tables and the fixed 12-gene signature formula are available from the corresponding author on reasonable request.
+**Data availability:** Single-cell data: GSE207493 and GSE159115 (GEO). Bulk data: TCGA-KIRC (UCSC Xena/GDC), E-MTAB-1980 (ArrayExpress), GSE29609 and GSE167573 (GEO). ICB data: Braun et al. 2020 supplementary workbook. The analysis scripts, figures, intermediate tables and the fixed 12-gene signature formula are openly available in the GitHub repository at https://github.com/dmuliuzhenglin-ai/ccRCC-TAM-signature. Large derived R objects are available from the corresponding author on reasonable request.
 
 **Conflicts of interest:** The authors declare no conflicts of interest.
 
