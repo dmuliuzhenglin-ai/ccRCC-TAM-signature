@@ -6,7 +6,7 @@
 
 **Manuscript title:** Single-cell-anchored immunosuppressive tumor-associated macrophage signature retaining a cuproptosis marker (DLAT) predicts prognosis in clear cell renal cell carcinoma
 
-**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Guanyu Wang¹, Dong Wang¹,*, and Jian Yin¹,*
+**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Yuru Min¹, Dong Wang¹,*, and Jian Yin¹,*
 
 † Co-first authors who contributed equally. * Corresponding authors.
 

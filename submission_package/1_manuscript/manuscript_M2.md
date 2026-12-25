@@ -2,7 +2,7 @@
 
 **Running title:** A single-cell-anchored TAM signature retaining DLAT in ccRCC
 
-**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Guanyu Wang¹, Dong Wang¹,*, and Jian Yin¹ ²,*
+**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Yuru Min¹, Dong Wang¹,*, and Jian Yin¹ ²,*
 
 † These authors are co-first authors and contributed equally to this work. * These authors are corresponding authors; Jian Yin is the senior (lead) corresponding author.
 
