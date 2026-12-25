@@ -4,7 +4,7 @@
 **Journal:** International Journal of Molecular Sciences (IJMS), MDPI
 **Round:** Major revision (Revision 1)
 **Date:** 2026-12-25
-**Authors:** Zhenglin Liu (Z.L.), Kang Yang (K.Y.), Yuru Min (Y.M.), Dong Wang (D.W.), Jian Yin (J.Y.)
+**Authors:** Zhenglin Liu (Z.L.), Kang Yang (K.Y.), Dong Wang (D.W.), Yuru Min (Y.M.), Jian Yin (J.Y.)
 
 > Status legend: **Revised in manuscript** (change made to the manuscript text/table); **Retained with explanation** (claim kept but qualified); **Deferred** (not performed this revision, with paste-ready explanation for the response letter). Locations refer to the revised `manuscript_M2.md` and the rebuilt `manuscript_M2.docx`.
 
@@ -204,7 +204,7 @@
 
 ## Declarations status
 
-- Author contributions: Z.L. and K.Y. — Methodology, Validation, Investigation, Formal analysis, Data curation, Writing – review & editing (Z.L. also Writing – original draft); Y.M. — Investigation, Data curation, Writing – review & editing; D.W. — Resources, Supervision, Writing – review & editing; J.Y. — Conceptualization, Resources, Supervision, Project administration.
+- Author contributions: Z.L., K.Y. and D.W. — Methodology, Validation, Investigation, Formal analysis, Data curation, Writing – review & editing (Z.L. also Writing – original draft); Y.M. — Investigation, Data curation, Writing – review & editing; J.Y. — Conceptualization, Resources, Supervision, Project administration.
 - Conflicts of interest: none declared.
 - Funding: no specific funding received from public, commercial, or not-for-profit agencies.
 - Ethics: public de-identified data only; IRB approval not required; informed consent not sought.

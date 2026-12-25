@@ -74,4 +74,4 @@ The four suggested reviewers cover the manuscript's four core directions: (1) cc
 
 ## General limitation note
 
-The finalized author list is Zhenglin Liu, Kang Yang, Yuru Min, Dong Wang and corresponding author Jian Yin, all of The Second Affiliated Hospital of Dalian Medical University (Jian Yin is also affiliated with Shenzhen Hospital of Southern Medical University). Conflict checks were run against the corresponding authors and this affiliation; no co-authorship, shared grant or shared laboratory was identified with the four proposed reviewers.
+The finalized author list is Zhenglin Liu, Kang Yang, Dong Wang, Yuru Min and corresponding author Jian Yin, all of The Second Affiliated Hospital of Dalian Medical University (Jian Yin is also affiliated with Shenzhen Hospital of Southern Medical University). Conflict checks were run against the corresponding author and this affiliation; no co-authorship, shared grant or shared laboratory was identified with the four proposed reviewers.

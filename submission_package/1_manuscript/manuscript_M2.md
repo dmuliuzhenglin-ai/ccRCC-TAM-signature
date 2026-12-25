@@ -2,15 +2,15 @@
 
 **Running title:** A single-cell-anchored TAM signature retaining DLAT in ccRCC
 
-**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Yuru Min¹, Dong Wang¹,*, and Jian Yin¹ ²,*
+**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Dong Wang¹,†, Yuru Min¹, and Jian Yin¹ ²,*
 
-† These authors are co-first authors and contributed equally to this work. * These authors are corresponding authors; Jian Yin is the senior (lead) corresponding author.
+† These authors are co-first authors and contributed equally to this work. * Jian Yin is the corresponding (senior/lead) author.
 
 **Affiliations:** ¹ Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; ² Shenzhen Hospital of Southern Medical University, Shenzhen, Guangdong, China
 
-**Co-first authors:** Zhenglin Liu (ORCID: 0009-0009-1964-8337; e-mail: liuzl02@dmu.edu.cn) and Kang Yang (e-mail: dmu_yk@126.com) contributed equally to this work. Zhenglin Liu is the submission contact.
+**Co-first authors:** Zhenglin Liu (ORCID: 0009-0009-1964-8337; e-mail: liuzl02@dmu.edu.cn), Kang Yang (e-mail: dmu_yk@126.com) and Dong Wang (e-mail: surgeonwd@sina.com) contributed equally to this work. Zhenglin Liu is the submission contact.
 
-**Corresponding authors:** Dong Wang, MD¹, Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: surgeonwd@sina.com. Jian Yin, MD¹ ² (senior/lead corresponding author), Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: jyin@dmu.edu.cn; Phone: +86 17709876333; ORCID: 0000-0002-5167-9821.
+**Corresponding author:** Jian Yin, MD¹ ² (senior/lead corresponding author), Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: jyin@dmu.edu.cn; Phone: +86 17709876333; ORCID: 0000-0002-5167-9821.
 
 ---
 
