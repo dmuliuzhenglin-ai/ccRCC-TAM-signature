@@ -1,0 +1,3041 @@
+{
+ "DLAT": {
+  "gene": "DLAT",
+  "ensg": "ENSG00000150768",
+  "slug": "ENSG00000150768-DLAT",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000150768-DLAT",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000150768",
+  "antibodies": [
+   "CAB003782",
+   "HPA040786"
+  ],
+  "summary": {
+   "Gene description": "Dihydrolipoamide S-acetyltransferase",
+   "Protein expression": "Ubiquitous cytoplasmic expression with a granular pattern.",
+   "Reliability score": "Supported"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000150768-DLAT/tissue/kidney",
+  "normal_kidney": {
+   "CAB003782": {
+    "Bowman's capsule": "Medium",
+    "Cells in glomeruli": "Medium",
+    "Cells in tubules": "-",
+    "Collecting ducts": "Medium",
+    "Distal tubules": "High",
+    "Proximal tubules (cell body)": "Medium",
+    "Proximal tubules (microvilli)": "Not detected"
+   },
+   "HPA040786": {
+    "Bowman's capsule": "-",
+    "Cells in glomeruli": "Low",
+    "Cells in tubules": "High",
+    "Collecting ducts": "-",
+    "Distal tubules": "-",
+    "Proximal tubules (cell body)": "-",
+    "Proximal tubules (microvilli)": "-"
+   }
+  },
+  "normal_kidney_imgs": {
+   "CAB003782": [
+    "https://images.proteinatlas.org/3782/11061_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/3782/11061_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/3782/11061_A_7_5_medium.jpg"
+   ],
+   "HPA040786": [
+    "https://images.proteinatlas.org/40786/125165_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/40786/125165_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/40786/125165_A_7_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000150768-DLAT/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "CAB003782": {
+     "High": 2,
+     "Medium": 14,
+     "Low": 4,
+     "Not detected": 0
+    },
+    "HPA040786": {
+     "High": 4,
+     "Medium": 13,
+     "Low": 0,
+     "Not detected": 4
+    }
+   },
+   "tally_tumor": {
+    "CAB003782": {
+     "High": 2,
+     "Medium": 11,
+     "Low": 2,
+     "Not detected": 0
+    },
+    "HPA040786": {
+     "High": 4,
+     "Medium": 13,
+     "Low": 0,
+     "Not detected": 4
+    }
+   },
+   "imgs": {
+    "CAB003782": [
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_7_1_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 60 Patient id: 1722 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_7_2_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 60 Patient id: 1722 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_7_3_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 83 Patient id: 1352 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_7_4_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 83 Patient id: 1352 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_7_6_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Female, age 72 Patient id: 2067 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_7_7_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 46 Patient id: 1741 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_7_8_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 46 Patient id: 1741 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_8_1_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_8_2_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_8_3_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Inflammation, NOS",
+      "title": "Male, age 68 Patient id: 1786 Kidney (T-71000) Inflammation, NOS (M-40000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_8_4_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Inflammation, NOS",
+      "title": "Male, age 68 Patient id: 1786 Kidney (T-71000) Inflammation, NOS (M-40000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_8_5_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_8_6_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_8_7_thumb.jpg",
+      "staining": "High",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 61 Patient id: 1859 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: High Intensity: Strong Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_8_8_thumb.jpg",
+      "staining": "High",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 61 Patient id: 1859 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: High Intensity: Strong Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_9_2_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_9_3_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 71 Patient id: 2034 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_9_4_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 71 Patient id: 2034 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_9_5_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 56 Patient id: 1933 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/3782/11060_A_9_6_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 56 Patient id: 1933 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     }
+    ],
+    "HPA040786": [
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_7_1_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 72 Patient id: 2545 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_7_2_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 72 Patient id: 2545 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_7_3_thumb.jpg",
+      "staining": "High",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: High Intensity: Strong Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_7_4_thumb.jpg",
+      "staining": "High",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: High Intensity: Strong Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_7_7_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_8_1_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_8_2_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_8_3_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_8_4_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_8_5_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_8_6_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_9_1_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_9_2_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_9_3_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_9_4_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_9_7_thumb.jpg",
+      "staining": "High",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: High Intensity: Strong Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/40786/125164_A_9_8_thumb.jpg",
+      "staining": "High",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: High Intensity: Strong Quantity: >75% Location: Cytoplasmic/membranous"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS",
+    "Inflammation, NOS",
+    "Normal tissue, NOS"
+   ],
+   "status": 200
+  }
+ },
+ "MT1G": {
+  "gene": "MT1G",
+  "ensg": "ENSG00000125144",
+  "slug": "ENSG00000125144-MT1G",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000125144-MT1G",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000125144",
+  "antibodies": [],
+  "summary": {
+   "Gene description": "Metallothionein 1G",
+   "Reliability score": "Pending normal tissue annotation."
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000125144-MT1G/tissue/kidney",
+  "normal_kidney": {},
+  "normal_kidney_imgs": {},
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000125144-MT1G/cancer/renal+cancer",
+   "available": false,
+   "tally": {},
+   "tally_tumor": {},
+   "imgs": {},
+   "diag": [],
+   "status": 200
+  }
+ },
+ "XCL1": {
+  "gene": "XCL1",
+  "ensg": "ENSG00000143184",
+  "slug": "ENSG00000143184-XCL1",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000143184-XCL1",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000143184",
+  "antibodies": [
+   "HPA057725"
+  ],
+  "summary": {
+   "Gene description": "X-C motif chemokine ligand 1",
+   "Protein expression": "Cytoplasmic expression in subsets of immune cells in several different tissues.",
+   "Reliability score": "Approved"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000143184-XCL1/tissue/kidney",
+  "normal_kidney": {
+   "HPA057725": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "Medium"
+   }
+  },
+  "normal_kidney_imgs": {
+   "HPA057725": [
+    "https://images.proteinatlas.org/57725/131633_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/57725/131633_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/57725/131633_A_7_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000143184-XCL1/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "HPA057725": {
+     "High": 0,
+     "Medium": 1,
+     "Low": 0,
+     "Not detected": 17
+    }
+   },
+   "tally_tumor": {
+    "HPA057725": {
+     "High": 0,
+     "Medium": 1,
+     "Low": 0,
+     "Not detected": 17
+    }
+   },
+   "imgs": {
+    "HPA057725": [
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 74 Patient id: 734 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 74 Patient id: 734 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_9_2_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/57725/131635_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS"
+   ],
+   "status": 200
+  }
+ },
+ "AURKB": {
+  "gene": "AURKB",
+  "ensg": "ENSG00000178999",
+  "slug": "ENSG00000178999-AURKB",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000178999-AURKB",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000178999",
+  "antibodies": [
+   "CAB005862"
+  ],
+  "summary": {
+   "Gene description": "Aurora kinase B",
+   "Protein expression": "Nuclear expression in several tissues, most abundant in immune cells of lymphoid tissues and gastrointestinal tract.",
+   "Reliability score": "Enhanced"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000178999-AURKB/tissue/kidney",
+  "normal_kidney": {
+   "CAB005862": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "Low"
+   }
+  },
+  "normal_kidney_imgs": {
+   "CAB005862": [
+    "https://images.proteinatlas.org/5862/15413_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/5862/15413_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/5862/15413_A_7_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000178999-AURKB/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "CAB005862": {
+     "High": 0,
+     "Medium": 3,
+     "Low": 8,
+     "Not detected": 10
+    }
+   },
+   "tally_tumor": {
+    "CAB005862": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 8,
+     "Not detected": 8
+    }
+   },
+   "imgs": {
+    "CAB005862": [
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_7_1_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 60 Patient id: 1722 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Nuclear"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_7_2_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 60 Patient id: 1722 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Nuclear"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 83 Patient id: 1352 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 83 Patient id: 1352 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_7_5_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Female, age 72 Patient id: 2067 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Nuclear"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_7_6_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Female, age 72 Patient id: 2067 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Nuclear"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_8_7_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_8_8_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_9_3_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Nuclear"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_9_4_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Nuclear"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_9_5_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous,nuclear"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_9_6_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous,nuclear"
+     },
+     {
+      "src": "https://images.proteinatlas.org/5862/15412_A_9_8_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 61 Patient id: 2540 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Nuclear"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS",
+    "Normal tissue, NOS"
+   ],
+   "status": 200
+  }
+ },
+ "HJURP": {
+  "gene": "HJURP",
+  "ensg": "ENSG00000123485",
+  "slug": "ENSG00000123485-HJURP",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000123485-HJURP",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000123485",
+  "antibodies": [
+   "HPA008436"
+  ],
+  "summary": {
+   "Gene description": "Holliday junction recognition protein",
+   "Protein expression": "Cytoplasmic expression in several tissues.",
+   "Reliability score": "Uncertain"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000123485-HJURP/tissue/kidney",
+  "normal_kidney": {
+   "HPA008436": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "Medium"
+   }
+  },
+  "normal_kidney_imgs": {
+   "HPA008436": [
+    "https://images.proteinatlas.org/8436/23279_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/8436/23279_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/8436/23279_A_7_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000123485-HJURP/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "HPA008436": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 6,
+     "Not detected": 18
+    }
+   },
+   "tally_tumor": {
+    "HPA008436": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 6,
+     "Not detected": 12
+    }
+   },
+   "imgs": {
+    "HPA008436": [
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_7_1_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 60 Patient id: 1722 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_7_2_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 60 Patient id: 1722 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 70 Patient id: 1498 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 70 Patient id: 1498 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Female, age 72 Patient id: 2067 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Female, age 72 Patient id: 2067 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_8_1_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_8_2_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_8_3_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 68 Patient id: 2452 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_8_4_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 68 Patient id: 2452 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 61 Patient id: 2540 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/8436/23259_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 61 Patient id: 2540 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS",
+    "Normal tissue, NOS"
+   ],
+   "status": 200
+  }
+ },
+ "TROAP": {
+  "gene": "TROAP",
+  "ensg": "ENSG00000135451",
+  "slug": "ENSG00000135451-TROAP",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000135451-TROAP",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000135451",
+  "antibodies": [
+   "HPA044102"
+  ],
+  "summary": {
+   "Gene description": "Trophinin associated protein",
+   "Protein expression": "General cytoplasmic and nuclear expression.",
+   "Reliability score": "Uncertain"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000135451-TROAP/tissue/kidney",
+  "normal_kidney": {
+   "HPA044102": {
+    "Cells in glomeruli": "Low",
+    "Cells in tubules": "Medium"
+   }
+  },
+  "normal_kidney_imgs": {
+   "HPA044102": [
+    "https://images.proteinatlas.org/44102/100476_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/44102/100476_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/44102/100476_A_7_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000135451-TROAP/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "HPA044102": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 2,
+     "Not detected": 20
+    }
+   },
+   "tally_tumor": {
+    "HPA044102": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 2,
+     "Not detected": 20
+    }
+   },
+   "imgs": {
+    "HPA044102": [
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 72 Patient id: 2545 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 72 Patient id: 2545 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_8_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_9_7_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: 75%-25% Location: Nuclear"
+     },
+     {
+      "src": "https://images.proteinatlas.org/44102/100477_A_9_8_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: 75%-25% Location: Nuclear"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS"
+   ],
+   "status": 200
+  }
+ },
+ "TPSB2": {
+  "gene": "TPSB2",
+  "ensg": "ENSG00000197253",
+  "slug": "ENSG00000197253-TPSB2",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000197253-TPSB2",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000197253",
+  "antibodies": [
+   "HPA049153",
+   "HPA049554"
+  ],
+  "summary": {
+   "Gene description": "Tryptase beta 2",
+   "Protein expression": "High cytoplasmic expression in leydig cells and immune cells.",
+   "Reliability score": "Supported"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000197253-TPSB2/tissue/kidney",
+  "normal_kidney": {
+   "HPA049153": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "Not detected"
+   },
+   "HPA049554": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "Not detected"
+   }
+  },
+  "normal_kidney_imgs": {
+   "HPA049153": [
+    "https://images.proteinatlas.org/49153/113575_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/49153/113575_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/49153/113575_A_7_5_medium.jpg"
+   ],
+   "HPA049554": [
+    "https://images.proteinatlas.org/49554/113470_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/49554/113470_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/49554/113470_A_7_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000197253-TPSB2/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "HPA049153": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 21
+    },
+    "HPA049554": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 20
+    }
+   },
+   "tally_tumor": {
+    "HPA049153": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 20
+    },
+    "HPA049554": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 19
+    }
+   },
+   "imgs": {
+    "HPA049153": [
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 54 Patient id: 3533 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 54 Patient id: 3533 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 68 Patient id: 2452 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 3225 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49153/113577_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 3225 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     }
+    ],
+    "HPA049554": [
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 68 Patient id: 2452 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 3225 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49554/113473_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 3225 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS",
+    "Normal tissue, NOS"
+   ],
+   "status": 200
+  }
+ },
+ "DPEP1": {
+  "gene": "DPEP1",
+  "ensg": "ENSG00000015413",
+  "slug": "ENSG00000015413-DPEP1",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000015413-DPEP1",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000015413",
+  "antibodies": [
+   "HPA009426",
+   "HPA012783"
+  ],
+  "summary": {
+   "Gene description": "Dipeptidase 1",
+   "Protein expression": "Cytoplasmic and luminal membrane expression in a group of tissues, including kidney, gastrointestinal tract and pancreas.",
+   "Reliability score": "Enhanced"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000015413-DPEP1/tissue/kidney",
+  "normal_kidney": {
+   "HPA009426": {
+    "Bowman's capsule": "-",
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "High",
+    "Collecting ducts": "-",
+    "Distal tubules": "-",
+    "Proximal tubules (cell body)": "-",
+    "Proximal tubules (microvilli)": "-"
+   },
+   "HPA012783": {
+    "Bowman's capsule": "Not detected",
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "-",
+    "Collecting ducts": "Not detected",
+    "Distal tubules": "Not detected",
+    "Proximal tubules (cell body)": "Medium",
+    "Proximal tubules (microvilli)": "High"
+   }
+  },
+  "normal_kidney_imgs": {
+   "HPA009426": [
+    "https://images.proteinatlas.org/9426/160077_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/9426/160077_A_7_5_medium.jpg",
+    "https://images.proteinatlas.org/9426/160077_A_9_5_medium.jpg"
+   ],
+   "HPA012783": [
+    "https://images.proteinatlas.org/12783/28817_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/12783/28817_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/12783/28817_A_7_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000015413-DPEP1/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "HPA009426": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 24
+    },
+    "HPA012783": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 23
+    }
+   },
+   "tally_tumor": {
+    "HPA009426": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 24
+    },
+    "HPA012783": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 17
+    }
+   },
+   "imgs": {
+    "HPA009426": [
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 76 Patient id: 567 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 76 Patient id: 567 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 72 Patient id: 711 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 72 Patient id: 711 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_8_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/9426/160002_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     }
+    ],
+    "HPA012783": [
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 60 Patient id: 1722 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 60 Patient id: 1722 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 70 Patient id: 1498 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 70 Patient id: 1498 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Female, age 72 Patient id: 2067 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Female, age 72 Patient id: 2067 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 68 Patient id: 2452 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_8_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 68 Patient id: 2452 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 61 Patient id: 2540 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12783/28816_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Male, age 61 Patient id: 2540 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS",
+    "Normal tissue, NOS"
+   ],
+   "status": 200
+  }
+ },
+ "SLC6A3": {
+  "gene": "SLC6A3",
+  "ensg": "ENSG00000142319",
+  "slug": "ENSG00000142319-SLC6A3",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000142319-SLC6A3",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000142319",
+  "antibodies": [
+   "CAB016249",
+   "CAB078172",
+   "HPA012763"
+  ],
+  "summary": {
+   "Gene description": "Solute carrier family 6 member 3",
+   "Protein expression": "Highly expressed in neurons in substantia nigra.",
+   "Reliability score": "Enhanced"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000142319-SLC6A3/tissue/kidney",
+  "normal_kidney": {
+   "CAB016249": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "Not detected"
+   },
+   "CAB078172": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "Not detected"
+   },
+   "HPA012763": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "Not detected"
+   }
+  },
+  "normal_kidney_imgs": {
+   "CAB016249": [
+    "https://images.proteinatlas.org/16249/164538_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/16249/164538_A_7_5_medium.jpg",
+    "https://images.proteinatlas.org/16249/164538_A_9_5_medium.jpg"
+   ],
+   "CAB078172": [
+    "https://images.proteinatlas.org/78172/164529_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/78172/164529_A_7_5_medium.jpg",
+    "https://images.proteinatlas.org/78172/164529_A_9_5_medium.jpg"
+   ],
+   "HPA012763": [
+    "https://images.proteinatlas.org/12763/164647_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/12763/164647_A_7_5_medium.jpg",
+    "https://images.proteinatlas.org/12763/164647_A_9_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000142319-SLC6A3/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "CAB016249": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 23
+    },
+    "CAB078172": {
+     "High": 0,
+     "Medium": 2,
+     "Low": 0,
+     "Not detected": 20
+    },
+    "HPA012763": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 22
+    }
+   },
+   "tally_tumor": {
+    "CAB016249": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 23
+    },
+    "CAB078172": {
+     "High": 0,
+     "Medium": 2,
+     "Low": 0,
+     "Not detected": 20
+    },
+    "HPA012763": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 22
+    }
+   },
+   "imgs": {
+    "CAB016249": [
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 89 Patient id: 3474 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 89 Patient id: 3474 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 79 Patient id: 220 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 79 Patient id: 220 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_8_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 2655 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/16249/164546_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 2655 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     }
+    ],
+    "CAB078172": [
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 89 Patient id: 3474 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 89 Patient id: 3474 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 79 Patient id: 220 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 79 Patient id: 220 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_8_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_9_7_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 2655 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/78172/164528_A_9_8_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 2655 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     }
+    ],
+    "HPA012763": [
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 89 Patient id: 3474 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 89 Patient id: 3474 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 79 Patient id: 220 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 79 Patient id: 220 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_8_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 2655 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/12763/164524_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 2655 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS"
+   ],
+   "status": 200
+  }
+ },
+ "ALDOB": {
+  "gene": "ALDOB",
+  "ensg": "ENSG00000136872",
+  "slug": "ENSG00000136872-ALDOB",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000136872-ALDOB",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000136872",
+  "antibodies": [
+   "CAB020827",
+   "HPA002198",
+   "HPA073201"
+  ],
+  "summary": {
+   "Gene description": "Aldolase, fructose-bisphosphate B",
+   "Protein expression": "Selective cytoplasmic expression in renal tubules, hepatocytes, small intestine and duodenum.",
+   "Reliability score": "Enhanced"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000136872-ALDOB/tissue/kidney",
+  "normal_kidney": {
+   "CAB020827": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "High"
+   },
+   "HPA002198": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "High"
+   },
+   "HPA073201": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "High"
+   }
+  },
+  "normal_kidney_imgs": {
+   "CAB020827": [
+    "https://images.proteinatlas.org/20827/48084_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/20827/48084_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/20827/48084_A_7_5_medium.jpg"
+   ],
+   "HPA002198": [
+    "https://images.proteinatlas.org/2198/8305_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/2198/8305_A_7_5_medium.jpg",
+    "https://images.proteinatlas.org/2198/8305_A_9_5_medium.jpg"
+   ],
+   "HPA073201": [
+    "https://images.proteinatlas.org/73201/171252_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/73201/171252_A_7_5_medium.jpg",
+    "https://images.proteinatlas.org/73201/171252_A_9_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000136872-ALDOB/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "CAB020827": {
+     "High": 0,
+     "Medium": 18,
+     "Low": 6,
+     "Not detected": 0
+    },
+    "HPA002198": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 24
+    },
+    "HPA073201": {
+     "High": 0,
+     "Medium": 8,
+     "Low": 0,
+     "Not detected": 13
+    }
+   },
+   "tally_tumor": {
+    "CAB020827": {
+     "High": 0,
+     "Medium": 16,
+     "Low": 6,
+     "Not detected": 0
+    },
+    "HPA002198": {
+     "High": 0,
+     "Medium": 0,
+     "Low": 0,
+     "Not detected": 24
+    },
+    "HPA073201": {
+     "High": 0,
+     "Medium": 8,
+     "Low": 0,
+     "Not detected": 13
+    }
+   },
+   "imgs": {
+    "CAB020827": [
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_7_1_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 54 Patient id: 3533 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_7_2_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 54 Patient id: 3533 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_7_3_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 56 Patient id: 1933 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_7_4_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 56 Patient id: 1933 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_7_5_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Female, age 72 Patient id: 2067 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_7_6_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Normal tissue, NOS",
+      "title": "Female, age 72 Patient id: 2067 Kidney (T-71000) Normal tissue, NOS (M-00100) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_7_7_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_7_8_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_8_1_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_8_2_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 1752 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_8_3_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 68 Patient id: 2452 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_8_4_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 68 Patient id: 2452 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_8_5_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_8_6_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_8_7_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_8_8_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_9_1_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_9_2_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Moderate Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_9_3_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_9_4_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_9_5_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_9_6_thumb.jpg",
+      "staining": "Low",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 57 Patient id: 3061 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Low Intensity: Weak Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_9_7_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 3225 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/20827/48083_A_9_8_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 3225 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: >75% Location: Cytoplasmic/membranous"
+     }
+    ],
+    "HPA002198": [
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 62 Patient id: 732 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 62 Patient id: 732 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 73 Patient id: 679 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 73 Patient id: 679 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 78 Patient id: 726 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 78 Patient id: 726 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 76 Patient id: 567 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 76 Patient id: 567 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 1263 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 1263 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 82 Patient id: 2635 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_8_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 82 Patient id: 2635 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 74 Patient id: 734 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 74 Patient id: 734 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Weak Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 57 Patient id: 310 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 57 Patient id: 310 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 61 Patient id: 443 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_9_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 61 Patient id: 443 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 885 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 885 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 61 Patient id: 913 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 61 Patient id: 913 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, uncertain malignant potential",
+      "title": "Male, age 63 Patient id: 1134 Kidney (T-71000) Adenocarcinoma, uncertain malignant potential (M-81401) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/2198/8304_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, uncertain malignant potential",
+      "title": "Male, age 63 Patient id: 1134 Kidney (T-71000) Adenocarcinoma, uncertain malignant potential (M-81401) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     }
+    ],
+    "HPA073201": [
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_7_3_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_7_4_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 52 Patient id: 2564 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_7_5_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_7_6_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_7_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_8_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_8_5_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_8_6_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 63 Patient id: 3616 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_9_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_9_7_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/73201/171251_A_9_8_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Strong Quantity: Location: Cytoplasmic/membranous"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS",
+    "Adenocarcinoma, uncertain malignant potential",
+    "Normal tissue, NOS"
+   ],
+   "status": 200
+  }
+ },
+ "LILRA4": {
+  "gene": "LILRA4",
+  "ensg": "ENSG00000239961",
+  "slug": "ENSG00000239961-LILRA4",
+  "hpa_url": "https://www.proteinatlas.org/ENSG00000239961-LILRA4",
+  "ensembl_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000239961",
+  "antibodies": [
+   "HPA049418"
+  ],
+  "summary": {
+   "Gene description": "Leukocyte immunoglobulin like receptor A4",
+   "Protein expression": "Cytoplasmic expression in subsets of immune cells.",
+   "Reliability score": "Approved"
+  },
+  "normal_kidney_url": "https://www.proteinatlas.org/ENSG00000239961-LILRA4/tissue/kidney",
+  "normal_kidney": {
+   "HPA049418": {
+    "Cells in glomeruli": "Not detected",
+    "Cells in tubules": "Not detected"
+   }
+  },
+  "normal_kidney_imgs": {
+   "HPA049418": [
+    "https://images.proteinatlas.org/49418/118151_A_9_5_medium.jpg",
+    "https://images.proteinatlas.org/49418/118151_A_8_5_medium.jpg",
+    "https://images.proteinatlas.org/49418/118151_A_7_5_medium.jpg"
+   ]
+  },
+  "normal_kidney_status": 200,
+  "renal_cancer": {
+   "url": "https://www.proteinatlas.org/ENSG00000239961-LILRA4/cancer/renal+cancer",
+   "available": true,
+   "tally": {
+    "HPA049418": {
+     "High": 0,
+     "Medium": 2,
+     "Low": 0,
+     "Not detected": 21
+    }
+   },
+   "tally_tumor": {
+    "HPA049418": {
+     "High": 0,
+     "Medium": 2,
+     "Low": 0,
+     "Not detected": 21
+    }
+   },
+   "imgs": {
+    "HPA049418": [
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_7_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 72 Patient id: 2545 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_7_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 72 Patient id: 2545 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_7_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_7_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 67 Patient id: 3039 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_7_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_7_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 59 Patient id: 3541 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_7_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2176 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_8_1_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_8_2_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 59 Patient id: 2261 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_8_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_8_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 80 Patient id: 2477 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_8_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_8_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 77 Patient id: 1831 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_8_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 2655 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_8_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 56 Patient id: 2655 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_9_1_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_9_2_thumb.jpg",
+      "staining": "Medium",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 1969 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Medium Intensity: Moderate Quantity: 75%-25% Location: Cytoplasmic/membranous"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_9_3_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_9_4_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 69 Patient id: 1901 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_9_5_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_9_6_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Female, age 64 Patient id: 2210 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_9_7_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     },
+     {
+      "src": "https://images.proteinatlas.org/49418/118150_A_9_8_thumb.jpg",
+      "staining": "Not detected",
+      "diagnosis": "Adenocarcinoma, NOS",
+      "title": "Male, age 63 Patient id: 3156 Kidney (T-71000) Adenocarcinoma, NOS (M-81403) Antibody staining: Not detected Intensity: Negative Quantity: None Location: None"
+     }
+    ]
+   },
+   "diag": [
+    "Adenocarcinoma, NOS"
+   ],
+   "status": 200
+  }
+ }
+}

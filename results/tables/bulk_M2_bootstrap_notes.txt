@@ -1,0 +1,45 @@
+M2 bootstrap stability + Harrell optimism correction — method and limitations
+seed: 20261224 | B = 500 bootstrap resamples | TCGA modeling cohort 532 tumor OS-complete, 175 events
+
+Method
+------
+- Reuses the exact M2 modeling input: same preprocessed log2 expression, the 119-gene M2 universe,
+  alpha = 1, lambda.min, 5-fold CV; fixed seed logic from build_model().
+- Each resample: nonparametric bootstrap (n = 532, with replacement) -> univariate Cox FDR gate
+  (fallback p < 0.05) -> LASSO Cox (cv.glmnet, lambda.min) -> multivariable Cox over retained genes.
+  For the 12 M2 genes we record selection indicator and the multivariable Cox coefficient
+  (coefficient = 0 when the gene is absent from that resample's model).
+- Harrell bootstrap optimism: apparent metric = model evaluated on its own bootstrap sample;
+  test metric = same bootstrap model evaluated on the original 532-sample cohort.
+  optimism = mean(apparent - test); corrected = original full-sample metric - optimism.
+- Metrics: C-index (concordance) and Cox calibration slope (coefficient of the linear predictor
+  in a Cox model refit on the evaluation cohort).
+
+Headline results (B = 500)
+---------------------------
+- C-index: original 0.7258, apparent mean 0.7634, test mean 0.7094, optimism 0.0540, corrected 0.6717.
+- Calibration slope: original 1.0000, apparent mean 1.0000, test mean 0.7102, optimism 0.2898, corrected 0.7102.
+- Selection frequency (95% Wilson CI) and sign consistency among nonzero coefs are in
+  bulk_M2_bootstrap_gene_summary.csv.
+
+Limitations (honest reporting)
+-----------------------------
+1. Selection frequency spans 0.444-0.954. XCL1 (0.444), AURKB (0.482), TPSB2 (0.528), DPEP1 (0.566),
+   SLC6A3 (0.602), TROAP (0.604), HJURP (0.640) are below a 0.70 stability cutoff and are not
+   stably retained under resampling. Only LUCAT1 (0.954), LILRA4 (0.826), MT1G (0.796), DLAT (0.720),
+   ALDOB (0.714) exceed 0.70.
+2. Coefficient distributions in the summary treat an absent gene as coefficient 0; medians and
+   quantiles therefore mix "not selected" with "selected effect". Prop_nonzero and sign_consistency
+   should be read alongside the frequency to separate these.
+3. Sign consistency among nonzero estimates is 0.82-0.99; TROAP (0.821) and AURKB (0.867) are the
+   least stable in sign.
+4. The corrected calibration slope 0.710 and corrected C-index 0.672 indicate moderate optimism /
+   shrinkage relative to the training-set apparent values; the apparent slope is ~1 by construction
+   (Cox refit on its own linear predictor), so the slope optimism is driven by the test-sample slope.
+5. This is internal bootstrap resampling on a single TCGA cohort only; it does not constitute external
+   validation of stability or transportability. No repeated k-fold split was run here.
+6. B = 500 (checkpointed; can be extended to 1000 by resuming bulk_M2_bootstrap_ckpt.rds). Results are
+   contingent on the fixed seed and the frozen input objects; they are not presented as universally
+   reproduced.
+7. The 12-gene coefficients remain the fixed M2 full-sample estimates; this analysis quantifies their
+   resampling stability and apparent optimism, it does not refit or replace the main M2 signature.
