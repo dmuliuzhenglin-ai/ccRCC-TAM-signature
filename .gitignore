@@ -1,0 +1,28 @@
+# Large raw data and regenerable intermediate objects
+data/
+*.rds
+*.Rds
+*.RData
+
+# Long-format / large score matrices
+*program_scores_long.csv
+motif_annot*
+
+# R and Python internals
+.Rhistory
+.Rproj.user/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Office lock/temp files
+~$*
+*.tmp
+
+# Build caches and previews
+lo_profile/
+preview/
+archive_preM2/
+
+# Local scratch files
+_tmp*
