@@ -2,13 +2,15 @@
 
 **Running title:** A single-cell-anchored TAM signature retaining DLAT in ccRCC
 
-**Authors:** Zhenglin Liu¹ and Jian Yin¹,*
+**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Guanyu Wang¹, Dong Wang¹,*, and Jian Yin¹ ²,*
 
-**Affiliations:** ¹ Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China
+† These authors are co-first authors and contributed equally to this work. * These authors are corresponding authors.
 
-**First author:** Zhenglin Liu; ORCID: 0009-0009-1964-8337; submission contact e-mail: liuzl02@dmu.edu.cn.
+**Affiliations:** ¹ Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; ² Shenzhen Hospital of Southern Medical University, Shenzhen, Guangdong, China
 
-**Corresponding author:** Jian Yin, MD, Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: jyin@dmu.edu.cn; Phone: +86 17709876333; ORCID: 0000-0002-5167-9821
+**Co-first authors:** Zhenglin Liu (ORCID: 0009-0009-1964-8337; e-mail: liuzl02@dmu.edu.cn) and Kang Yang (e-mail: dmu_yk@126.com) contributed equally to this work. Zhenglin Liu is the submission contact.
+
+**Corresponding authors:** Dong Wang, MD¹, Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: surgeonwd@sina.com. Jian Yin, MD¹ ², Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: jyin@dmu.edu.cn; Phone: +86 17709876333; ORCID: 0000-0002-5167-9821.
 
 ---
 

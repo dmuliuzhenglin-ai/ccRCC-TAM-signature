@@ -6,13 +6,15 @@
 
 **Manuscript title:** Single-cell-anchored immunosuppressive tumor-associated macrophage signature retaining a cuproptosis marker (DLAT) predicts prognosis in clear cell renal cell carcinoma
 
-**Authors:** Zhenglin Liu¹ and Jian Yin¹,*
+**Authors:** Zhenglin Liu¹,†, Kang Yang¹,†, Guanyu Wang¹, Dong Wang¹,*, and Jian Yin¹,*
+
+† Co-first authors who contributed equally. * Corresponding authors.
 
 **Affiliation:** ¹ Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China
 
-**Corresponding author:** Jian Yin, MD, Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: jyin@dmu.edu.cn; Phone: +86 17709876333; ORCID: 0000-0002-5167-9821
+**Corresponding authors:** Dong Wang, MD, Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: surgeonwd@sina.com; and Jian Yin, MD, Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University, 467 Zhongshan Road, Shahekou District, Dalian 116023, Liaoning, China; Email: jyin@dmu.edu.cn; Phone: +86 17709876333; ORCID: 0000-0002-5167-9821.
 
-**First author:** Zhenglin Liu; ORCID: 0009-0009-1964-8337; submission contact e-mail: liuzl02@dmu.edu.cn.
+**Co-first authors:** Zhenglin Liu (ORCID: 0009-0009-1964-8337; e-mail: liuzl02@dmu.edu.cn) and Kang Yang (e-mail: dmu_yk@126.com) contributed equally to this work. Zhenglin Liu is the submission contact.
 
 ---
 
