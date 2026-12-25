@@ -1,0 +1,4 @@
+comparison,metric,metric_label,n_ccRCC,n_normal,median_ccRCC,median_normal,mean_ccRCC,mean_normal,delta,AUC,p_value,method,cell_level_direction,consistent
+within_GSE159115_donor,frac_supp_tam,suppressive TAM / TAM fraction,7,5,0.655616942909761,0.018348623853211,0.562820447841422,0.0239000391186036,0.63726831905655,1,0.00568125613068249,"Wilcoxon rank-sum (donor-level, exact=FALSE)",enriched_in_ccRCC,yes
+within_GSE159115_donor,mean_tam_m2_tam,mean tam_m2 score in TAM,7,5,1.54362356475556,0.566602271502799,1.39469245447878,0.445828818874301,0.977021293252761,1,0.00576612091423726,"Wilcoxon rank-sum (donor-level, exact=FALSE)",enriched_in_ccRCC,yes
+within_GSE159115_donor,pb_marker_program,pseudobulk suppressive-TAM marker program,7,6,3.1314177335546,3.42369030881406,3.08256682936535,3.40285495191277,-0.292272575259465,0.0476190476190476,0.00822097132068858,"Wilcoxon rank-sum (donor-level, exact=FALSE)",enriched_in_ccRCC,no

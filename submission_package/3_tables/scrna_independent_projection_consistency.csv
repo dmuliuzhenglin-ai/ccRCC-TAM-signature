@@ -1,0 +1,5 @@
+direction,reference_dataset,target_dataset,metric,comparison,n_cells_ccRCC,n_cells_normal,median_ccRCC,median_normal,delta,frac_ccRCC,frac_normal,odds_ratio,AUC,p_value,main_direction,reproduced
+A:GSE207493->GSE159115,GSE207493,GSE159115,M2_signature_score,target_ccRCC_vs_target_normal,16076,4547,0,0.223847736679288,-0.223847736679288,,,,0.239585892127853,0,higher_in_normal,yes
+A:GSE207493->GSE159115,GSE207493,GSE159115,suppressive_TAM_fraction,target_ccRCC_vs_target_normal,3253,827,,,,0.543498309252997,0.0181378476420798,64.5275178595234,,3.05026660269443e-209,enriched_in_ccRCC,yes
+B:GSE159115->GSE207493,GSE159115,GSE207493,M2_signature_score,target_ccRCC_vs_reference_normal_baseline,57000,0,0,0.223847736679288,-0.223847736679288,,,,0.214687684959044,0,higher_in_normal,yes
+B:GSE159115->GSE207493,GSE159115,GSE207493,suppressive_TAM_fraction,target_ccRCC_vs_reference_normal_baseline,7255,0,,,,0.585802894555479,0.0278113663845224,49.4486068591588,,6.48374492457799e-246,enriched_in_ccRCC,yes
