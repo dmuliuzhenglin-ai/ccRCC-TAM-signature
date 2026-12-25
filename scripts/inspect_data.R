@@ -1,0 +1,25 @@
+suppressPackageStartupMessages({ library(Seurat) })
+ROOT <- "D:/KIRC_IJMS"
+
+cat("================ GSE269826 macrophages ================\n")
+mac <- readRDS(file.path(ROOT, "data/raw/scRNA/GSE269826/extracted/GSE269826_Freshbiopsies_macrophages_ccRCC_and_normal_reclustered.rds"))
+print(class(mac))
+print(dim(mac))
+print(Assays(mac))
+print(DefaultAssay(mac))
+cat("meta columns:\n"); print(colnames(mac@meta.data))
+cat("Idents head:\n"); print(head(Idents(mac), 20))
+cat("Idents table:\n"); print(table(Idents(mac)))
+cat("meta head:\n"); print(head(mac@meta.data, 3))
+
+cat("\n================ GSE269826 epithelial T25 ================\n")
+epi <- readRDS(file.path(ROOT, "data/raw/scRNA/GSE269826/extracted/GSE269826_Freshbiopsies_epithelial_T25_ccRCC_reclustered.rds"))
+print(dim(epi))
+cat("meta columns:\n"); print(colnames(epi@meta.data))
+cat("Idents table:\n"); print(table(Idents(epi)))
+
+cat("\n================ GSE159115 anno csv ================\n")
+a159 <- read.csv(file.path(ROOT, "data/raw/scRNA/GSE159115/extracted/GSE159115_ccRCC_anno.csv"), check.names = FALSE)
+cat("dim:\n"); print(dim(a159))
+cat("columns:\n"); print(colnames(a159))
+print(head(a159, 3))

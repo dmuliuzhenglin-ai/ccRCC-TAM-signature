@@ -1,0 +1,11 @@
+suppressPackageStartupMessages({library(jsonlite); library(data.table)})
+em <- readRDS("D:/KIRC_IJMS/results/rds/bulk_emtab1980.rds")
+cat("EMTAB expr dim:", nrow(em$expr), "x", ncol(em$expr), "\n")
+cat("EMTAB colnames (first 10):\n"); print(head(colnames(em$expr), 10))
+pat <- fromJSON("D:/KIRC_IJMS/results/logs/cbp_utokyo_patient.json",
+                flatten = TRUE)
+cat("\npatient JSON cols:\n"); print(colnames(pat))
+cat("\nVITAL_STATUS values:\n")
+print(table(pat$value[pat$clinicalAttributeId=="VITAL_STATUS"]))
+cat("\nunique patients:", length(unique(pat$patientId)), "\n")
+cat("patientId examples:\n"); print(head(unique(pat$patientId), 10))

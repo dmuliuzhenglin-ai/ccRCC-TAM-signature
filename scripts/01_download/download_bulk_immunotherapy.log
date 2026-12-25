@@ -1,0 +1,30 @@
+[2026-12-24 03:51:13] [Braun] D:\KIRC_IJMS\data\raw\immunotherapy\Braun_2020_NatMed_CM025\41591_2020_839_MOESM2_ESM.xlsx <- https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-020-0839-y/MediaObjects/41591_2020_839_MOESM2_ESM.xlsx
+[2026-12-24 03:51:24]   sheet S1_Clinical_and_Immune_Data: cols=121 head=['Supplementary Table 1. Clinical and immune phenotype data for the CheckMate cohorts.', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5']
+[2026-12-24 03:51:24]   sheet S2_WES_Data: cols=27 head=['Supplementary Table 2. Somatic mutations in the CheckMate cohorts (MAF file).', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5']
+[2026-12-24 03:51:24]   sheet S3A_MutSig2CV: cols=5 head=['Supplementary Table 3. Significantly recurrent mutations (MutSig2CV, n = 454 WES samples)', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4']
+[2026-12-24 03:51:24]   sheet S3B_GISTIC2: cols=426 head=['Supplementary Table 3. Copy number alterations (GISTIC2, n = 417 CNV samples)', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5']
+[2026-12-24 03:51:24]   sheet S4A_RNA_Expression: cols=312 head=['Supplementary Table 4. RNA expression (normalized expression matrix).', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5']
+[2026-12-24 03:51:24]   sheet S4B_ssGSEA: cols=313 head=['Supplementary Table 4. Gene set enrichment (ssGSEA).', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5']
+[2026-12-24 03:51:24]   sheet S4C_CIBERSORTx: cols=312 head=['Supplementary Table 4. Immune deconvolution (CIBERSORTx).', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5']
+[2026-12-24 03:51:24]   sheet S4D_ERV_Expression: cols=312 head=['Supplementary Table 4. ERV expression.', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5']
+[2026-12-24 03:52:43] [E-MTAB-3218] E-MTAB-3218.idf.txt <- https://ftp.ebi.ac.uk/pub/databases/arrayexpress/data/experiment/MTAB/E-MTAB-3218/E-MTAB-3218.idf.txt
+[2026-12-24 03:52:44] [E-MTAB-3218] E-MTAB-3218.sdrf.txt <- https://ftp.ebi.ac.uk/pub/databases/arrayexpress/data/experiment/MTAB/E-MTAB-3218/E-MTAB-3218.sdrf.txt
+[2026-12-24 03:52:45] Partial manifest written: D:\KIRC_IJMS\data\raw\immunotherapy\partials\immunotherapy.csv
+[2026-12-24 03:56:01] [Braun] D:\KIRC_IJMS\data\raw\immunotherapy\Braun_2020_NatMed_CM025\41591_2020_839_MOESM2_ESM.xlsx <- https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-020-0839-y/MediaObjects/41591_2020_839_MOESM2_ESM.xlsx
+[2026-12-24 03:57:12]   S1 rows=1006; S4A genes=43893 samples=311; RNA_ID overlap=311
+[2026-12-24 03:57:12]   Cohort: {'CM-025': 803, 'CM-010': 168, 'CM-009': 35}
+[2026-12-24 03:57:12]   Arm: {'NIVOLUMAB': 609, 'EVEROLIMUS': 397}
+[2026-12-24 03:57:12]   Benefit: {'ICB': 405, 'NCB': 314, 'CB': 286, nan: 1}
+[2026-12-24 03:57:12]   ORR: {'SD': 448, 'PD': 322, 'CRPR': 111, 'NE': 80, 'PR': 40, 'CR': 3, 'NEVER TREATED': 1, 'EARLY DISCONTINUATION DUE TO TOXICITY': 1}
+[2026-12-24 03:57:12] [E-MTAB-3218] E-MTAB-3218.idf.txt <- https://ftp.ebi.ac.uk/pub/databases/arrayexpress/data/experiment/MTAB/E-MTAB-3218/E-MTAB-3218.idf.txt
+[2026-12-24 03:57:12] [E-MTAB-3218] E-MTAB-3218.sdrf.txt <- https://ftp.ebi.ac.uk/pub/databases/arrayexpress/data/experiment/MTAB/E-MTAB-3218/E-MTAB-3218.sdrf.txt
+[2026-12-24 03:57:12] Partial manifest written: D:\KIRC_IJMS\data\raw\immunotherapy\partials\immunotherapy.csv
+[2026-12-24 04:03:53] [Braun] D:\KIRC_IJMS\data\raw\immunotherapy\Braun_2020_NatMed_CM025\41591_2020_839_MOESM2_ESM.xlsx <- https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-020-0839-y/MediaObjects/41591_2020_839_MOESM2_ESM.xlsx
+[2026-12-24 04:05:02]   S1 rows=1006; S4A genes=43893 samples=311; RNA_ID overlap=311
+[2026-12-24 04:05:02]   Cohort: {'CM-025': 803, 'CM-010': 168, 'CM-009': 35}
+[2026-12-24 04:05:02]   Arm: {'NIVOLUMAB': 609, 'EVEROLIMUS': 397}
+[2026-12-24 04:05:02]   Benefit: {'ICB': 405, 'NCB': 314, 'CB': 286, nan: 1}
+[2026-12-24 04:05:02]   ORR: {'SD': 448, 'PD': 322, 'CRPR': 111, 'NE': 80, 'PR': 40, 'CR': 3, 'NEVER TREATED': 1, 'EARLY DISCONTINUATION DUE TO TOXICITY': 1}
+[2026-12-24 04:05:02] [E-MTAB-3218] E-MTAB-3218.idf.txt <- https://ftp.ebi.ac.uk/pub/databases/arrayexpress/data/experiment/MTAB/E-MTAB-3218/E-MTAB-3218.idf.txt
+[2026-12-24 04:05:02] [E-MTAB-3218] E-MTAB-3218.sdrf.txt <- https://ftp.ebi.ac.uk/pub/databases/arrayexpress/data/experiment/MTAB/E-MTAB-3218/E-MTAB-3218.sdrf.txt
+[2026-12-24 04:05:02] Partial manifest written: D:\KIRC_IJMS\data\raw\immunotherapy\partials\immunotherapy.csv

@@ -1,0 +1,485 @@
+[2026-12-24 03:38:38] === GSE159115 [matrix] GSE159115_series_matrix.txt.gz
+[2026-12-24 03:39:28]     GSE159115_series_matrix.txt.gz: 0.0 MiB (9.1 MiB/s)
+[2026-12-24 03:39:28]     -> verified; md5=7f794fe28eb2a2d78302ac05fbae16cb; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:39:28] === GSE159115 [soft] GSE159115_family.soft.gz
+[2026-12-24 03:39:54]     GSE159115_family.soft.gz: 0.0 MiB (9.3 MiB/s)
+[2026-12-24 03:39:54]     -> verified; md5=c513192588c353f39309a08e883f1980; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:39:54] === GSE159115 [suppl] GSE159115_RAW.tar
+[2026-12-24 03:40:14]     GSE159115_RAW.tar: 64.0 MiB (9.3 MiB/s)
+[2026-12-24 03:40:18]     -> verified; md5=c27580bf8d25ab6742128b387ba88436; archive extracted; members=14; sample=['GSM4819725_SI_18854_filtered_gene_bc_matrices_h5.h5', 'GSM4819726_SI_18856_filtered_gene_bc_matrices_h5.h5', 'GSM4819727_SI_18855_filtered_gene_bc_matrices_h5.h5', 'GSM4819728_SI_19704_filtered_gene_bc_matrices_h5.h5', 'GSM4819729_SI_19703_filtered_gene_bc_matrices_h5.h5']
+[2026-12-24 03:40:18] === GSE159115 [suppl] GSE159115_ccRCC_anno.csv.gz
+[2026-12-24 03:40:27]     GSE159115_ccRCC_anno.csv.gz: 0.9 MiB (0.5 MiB/s)
+[2026-12-24 03:40:27]     -> verified; md5=3d429e78169ab53ac4c5375d19ed83ef; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:40:27] === GSE159115 [suppl] GSE159115_chRCC_anno.csv.gz
+[2026-12-24 03:40:30]     GSE159115_chRCC_anno.csv.gz: 0.1 MiB (0.2 MiB/s)
+[2026-12-24 03:40:30]     -> verified; md5=01a0397a020c362c5deb1c3703e16935; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:40:30] === GSE159115 [suppl] GSE159115_normal_anno.csv.gz
+[2026-12-24 03:40:34]     GSE159115_normal_anno.csv.gz: 0.3 MiB (0.3 MiB/s)
+[2026-12-24 03:40:34]     -> verified; md5=2b40a488ea4bbf479920e5c56ba261d9; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:40:34] === GSE159115 [suppl] filelist.txt
+[2026-12-24 03:40:39]     filelist.txt: 0.0 MiB (1.5 MiB/s)
+[2026-12-24 03:40:39]     attempt 1/5 failed: OSError('size mismatch: got 1330, total 343')
+[2026-12-24 03:40:44]     attempt 2/5 failed: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[2026-12-24 03:40:56]     filelist.txt: 0.0 MiB (1.3 MiB/s)
+[2026-12-24 03:40:56]     attempt 3/5 failed: OSError('size mismatch: got 314, total 343')
+[2026-12-24 03:41:15]     attempt 4/5 failed: ContentDecodingError(DecodeError('Received response with content-encoding: gzip, but failed to decode it.', error('Error -3 while decompressing data: incorrect header check')))
+[2026-12-24 03:41:41]     attempt 5/5 failed: ContentDecodingError(DecodeError('Received response with content-encoding: gzip, but failed to decode it.', error('Error -3 while decompressing data: incorrect header check')))
+[2026-12-24 03:42:06] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 03:42:06] GSE269826: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 03:42:06] GSE159115: 7 records, 6 downloaded, ~116.2 MiB
+[2026-12-24 03:42:06] GSE207493: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 03:43:33] === GSE159115 [matrix] GSE159115_series_matrix.txt.gz
+[2026-12-24 03:43:40]     -> verified; md5=7f794fe28eb2a2d78302ac05fbae16cb; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:43:40] === GSE159115 [soft] GSE159115_family.soft.gz
+[2026-12-24 03:43:44]     -> verified; md5=c513192588c353f39309a08e883f1980; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:43:44] === GSE159115 [suppl] GSE159115_RAW.tar
+[2026-12-24 03:43:48]     -> verified; md5=c27580bf8d25ab6742128b387ba88436; archive members=14; archive members=14; GSM4819725_SI_18854_filtered_gene_bc_matrices_h5.h5: h5 open ok; top groups=['GRCh38']; shape=[33694, 1704] | GSM4819726_SI_18856_filtered_gene_bc_matrices_h5.h5: h5 open ok; top groups=['GRCh38']; shape=[33694, 1410] | GSM4819727_SI_18855_filtered_gene_bc_matrices_h5.h5: h5 open ok; top groups=['GRCh38']; shape=[33694, 1660]; +11 more h5
+[2026-12-24 03:43:48] === GSE159115 [suppl] GSE159115_ccRCC_anno.csv.gz
+[2026-12-24 03:43:52]     -> verified; md5=3d429e78169ab53ac4c5375d19ed83ef; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:43:52] === GSE159115 [suppl] GSE159115_chRCC_anno.csv.gz
+[2026-12-24 03:43:55]     -> verified; md5=01a0397a020c362c5deb1c3703e16935; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:43:55] === GSE159115 [suppl] GSE159115_normal_anno.csv.gz
+[2026-12-24 03:43:58]     -> verified; md5=2b40a488ea4bbf479920e5c56ba261d9; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:43:58] === GSE159115 [suppl] filelist.txt
+[2026-12-24 03:44:04]     filelist.txt: 0.0 MiB (2.2 MiB/s)
+[2026-12-24 03:44:04]     -> verified; md5=3228eb25069aca3ea845aad5f1e264a1; text readable; lines=16
+[2026-12-24 03:44:04] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 03:44:04] GSE269826: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 03:44:04] GSE159115: 7 records, 7 downloaded, ~116.2 MiB
+[2026-12-24 03:44:04] GSE207493: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 03:44:21] === GSE207493 [matrix] GSE207493_series_matrix.txt.gz
+[2026-12-24 03:44:34]     GSE207493_series_matrix.txt.gz: 0.0 MiB (0.2 MiB/s)
+[2026-12-24 03:44:35]     -> verified; md5=18fcc9f7cd4c826823886b0263599a68; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:44:35] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 03:44:35] GSE269826: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 03:44:35] GSE159115: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 03:44:35] GSE207493: 1 records, 1 downloaded, ~0.0 MiB
+[2026-12-24 03:44:35] === GSE207493 [soft] GSE207493_family.soft.gz
+[2026-12-24 03:44:45]     GSE207493_family.soft.gz: 0.0 MiB (10.0 MiB/s)
+[2026-12-24 03:44:45]     -> verified; md5=e19f9cc8962a845645e88739661618a9; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:44:45] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 03:44:45] GSE269826: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 03:44:45] GSE159115: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 03:44:45] GSE207493: 1 records, 1 downloaded, ~0.0 MiB
+[2026-12-24 03:45:19] === GSE207493 [matrix] GSE207493_series_matrix.txt.gz
+[2026-12-24 03:45:21]     -> verified; md5=18fcc9f7cd4c826823886b0263599a68; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:45:21] === GSE207493 [soft] GSE207493_family.soft.gz
+[2026-12-24 03:45:22]     -> verified; md5=e19f9cc8962a845645e88739661618a9; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 03:45:22] === GSE207493 [suppl] GSE207493_scATAC-seq.tar.gz
+[2026-12-24 03:45:22]     deferred (oversized): GSE207493_scATAC-seq.tar.gz
+[2026-12-24 03:45:22] === GSE207493 [suppl] GSE207493_scRNA-seq.tar.gz
+[2026-12-24 03:45:34]     GSE207493_scRNA-seq.tar.gz: 64.0 MiB (7.1 MiB/s)
+[2026-12-24 03:46:22]     GSE207493_scRNA-seq.tar.gz: 128.0 MiB (2.2 MiB/s)
+[2026-12-24 03:47:48]     GSE207493_scRNA-seq.tar.gz: 192.0 MiB (1.3 MiB/s)
+[2026-12-24 03:49:34]     GSE207493_scRNA-seq.tar.gz: 256.0 MiB (1.0 MiB/s)
+[2026-12-24 03:52:47]     GSE207493_scRNA-seq.tar.gz: 320.0 MiB (0.7 MiB/s)
+[2026-12-24 04:01:28]     GSE207493_scRNA-seq.tar.gz: 384.0 MiB (0.4 MiB/s)
+[2026-12-24 04:08:33]     GSE207493_scRNA-seq.tar.gz: 448.0 MiB (0.3 MiB/s)
+[2026-12-24 04:14:03]     GSE207493_scRNA-seq.tar.gz: 512.0 MiB (0.3 MiB/s)
+[2026-12-24 04:17:08]     GSE207493_scRNA-seq.tar.gz: 576.0 MiB (0.3 MiB/s)
+[2026-12-24 04:19:31]     GSE207493_scRNA-seq.tar.gz: 640.0 MiB (0.3 MiB/s)
+[2026-12-24 04:20:58]     GSE207493_scRNA-seq.tar.gz: 704.0 MiB (0.3 MiB/s)
+[2026-12-24 04:21:47]     GSE207493_scRNA-seq.tar.gz: 768.0 MiB (0.4 MiB/s)
+[2026-12-24 04:22:42]     GSE207493_scRNA-seq.tar.gz: 832.0 MiB (0.4 MiB/s)
+[2026-12-24 04:23:35]     GSE207493_scRNA-seq.tar.gz: 896.0 MiB (0.4 MiB/s)
+[2026-12-24 04:24:37]     GSE207493_scRNA-seq.tar.gz: 960.0 MiB (0.4 MiB/s)
+[2026-12-24 04:27:41]     GSE207493_scRNA-seq.tar.gz: 1024.0 MiB (0.4 MiB/s)
+[2026-12-24 04:32:06]     attempt 1/5 failed: ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(1096110389 bytes read, 396496924 more expected)', IncompleteRead(1096110389 bytes read, 396496924 more expected)))
+[2026-12-24 04:33:16]     GSE207493_scRNA-seq.tar.gz: 1088.0 MiB (22.0 MiB/s)
+[2026-12-24 04:33:21]     GSE207493_scRNA-seq.tar.gz: 1152.0 MiB (21.2 MiB/s)
+[2026-12-24 04:33:25]     GSE207493_scRNA-seq.tar.gz: 1216.0 MiB (21.0 MiB/s)
+[2026-12-24 04:33:38]     GSE207493_scRNA-seq.tar.gz: 1280.0 MiB (18.0 MiB/s)
+[2026-12-24 04:33:44]     GSE207493_scRNA-seq.tar.gz: 1344.0 MiB (17.5 MiB/s)
+[2026-12-24 04:33:50]     GSE207493_scRNA-seq.tar.gz: 1408.0 MiB (17.1 MiB/s)
+[2026-12-24 04:33:55]     -> verified; md5=92351300e2a790f2d5ec0e7930124836; archive extracted; members=1; sample=[]
+[2026-12-24 04:33:55] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 04:33:55] GSE269826: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 04:33:55] GSE159115: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 04:33:55] GSE207493: 4 records, 3 downloaded, ~1423.5 MiB
+[2026-12-24 04:36:45] === GSE207493 [matrix] GSE207493_series_matrix.txt.gz
+[2026-12-24 04:36:47]     -> verified; md5=18fcc9f7cd4c826823886b0263599a68; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 04:36:47] === GSE207493 [soft] GSE207493_family.soft.gz
+[2026-12-24 04:36:49]     -> verified; md5=e19f9cc8962a845645e88739661618a9; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 04:36:49] === GSE207493 [suppl] GSE207493_scATAC-seq.tar.gz
+[2026-12-24 04:36:49]     deferred (oversized): GSE207493_scATAC-seq.tar.gz
+[2026-12-24 04:36:49] === GSE207493 [suppl] GSE207493_scRNA-seq.tar.gz
+[2026-12-24 04:36:55]     -> verified; md5=92351300e2a790f2d5ec0e7930124836; archive extracted; members=1; sample=[]
+[2026-12-24 04:36:55] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 04:36:55] GSE269826: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 04:36:55] GSE159115: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 04:36:55] GSE207493: 4 records, 3 downloaded, ~1423.5 MiB
+[2026-12-24 05:38:05] === GSE207493 [matrix] GSE207493_series_matrix.txt.gz
+[2026-12-24 05:38:07]     -> verified; md5=18fcc9f7cd4c826823886b0263599a68; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:07] === GSE207493 [soft] GSE207493_family.soft.gz
+[2026-12-24 05:38:09]     -> verified; md5=e19f9cc8962a845645e88739661618a9; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:09] === GSE207493 [suppl] GSE207493_scATAC-seq.tar.gz
+[2026-12-24 05:38:09]     deferred (oversized): GSE207493_scATAC-seq.tar.gz
+[2026-12-24 05:38:09] === GSE207493 [suppl] GSE207493_scRNA-seq.tar.gz
+[2026-12-24 05:38:15]     -> verified; md5=92351300e2a790f2d5ec0e7930124836; archive members=1; mtx members=19; RCC100: mtx dims rows=33538 cols=11561 entries=26567710 | RCC101: mtx dims rows=33538 cols=10044 entries=15685169 | RCC103: mtx dims rows=33538 cols=10210 entries=20352466; +16 more mtx
+[2026-12-24 05:38:15] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 05:38:15] GSE269826: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 05:38:15] GSE159115: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 05:38:15] GSE207493: 4 records, 3 downloaded, ~1423.5 MiB
+[2026-12-24 05:38:32] === GSE159115 [matrix] GSE159115_series_matrix.txt.gz
+[2026-12-24 05:38:33]     -> verified; md5=7f794fe28eb2a2d78302ac05fbae16cb; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:33] === GSE159115 [soft] GSE159115_family.soft.gz
+[2026-12-24 05:38:34]     -> verified; md5=c513192588c353f39309a08e883f1980; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:34] === GSE159115 [suppl] GSE159115_RAW.tar
+[2026-12-24 05:38:35]     -> verified; md5=c27580bf8d25ab6742128b387ba88436; archive members=14; h5 members=14; GSM4819725_SI_18854_filtered_gene_bc_matrices_h5.h5: h5 open ok; top groups=['GRCh38']; shape=[33694, 1704] | GSM4819726_SI_18856_filtered_gene_bc_matrices_h5.h5: h5 open ok; top groups=['GRCh38']; shape=[33694, 1410] | GSM4819727_SI_18855_filtered_gene_bc_matrices_h5.h5: h5 open ok; top groups=['GRCh38']; shape=[33694, 1660]; +11 more h5
+[2026-12-24 05:38:35] === GSE159115 [suppl] GSE159115_ccRCC_anno.csv.gz
+[2026-12-24 05:38:36]     -> verified; md5=3d429e78169ab53ac4c5375d19ed83ef; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:36] === GSE159115 [suppl] GSE159115_chRCC_anno.csv.gz
+[2026-12-24 05:38:38]     -> verified; md5=01a0397a020c362c5deb1c3703e16935; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:38] === GSE159115 [suppl] GSE159115_normal_anno.csv.gz
+[2026-12-24 05:38:39]     -> verified; md5=2b40a488ea4bbf479920e5c56ba261d9; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:39] === GSE159115 [suppl] filelist.txt
+[2026-12-24 05:38:40]     -> verified; md5=3228eb25069aca3ea845aad5f1e264a1; text readable; lines=16
+[2026-12-24 05:38:40] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 05:38:40] GSE269826: 0 records, 0 downloaded, ~0.0 MiB
+[2026-12-24 05:38:40] GSE159115: 7 records, 7 downloaded, ~116.2 MiB
+[2026-12-24 05:38:40] GSE207493: 4 records, 3 downloaded, ~1423.5 MiB
+[2026-12-24 05:38:47] === GSE269826 [matrix] GSE269826-GPL24676_series_matrix.txt.gz
+[2026-12-24 05:38:49]     GSE269826-GPL24676_series_matrix.txt.gz: 0.0 MiB (21.6 MiB/s)
+[2026-12-24 05:38:49]     -> verified; md5=98934f572ec46b0d7081a3d7cda8b5f7; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:49] === GSE269826 [matrix] GSE269826-GPL30173_series_matrix.txt.gz
+[2026-12-24 05:38:50]     GSE269826-GPL30173_series_matrix.txt.gz: 0.0 MiB (11.3 MiB/s)
+[2026-12-24 05:38:50]     -> verified; md5=25a3987d87a84da689c842b8710fb0bc; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:50] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 05:38:50] GSE269826: 2 records, 2 downloaded, ~0.0 MiB
+[2026-12-24 05:38:50] GSE159115: 7 records, 7 downloaded, ~116.2 MiB
+[2026-12-24 05:38:50] GSE207493: 4 records, 3 downloaded, ~1423.5 MiB
+[2026-12-24 05:38:51] === GSE269826 [soft] GSE269826_family.soft.gz
+[2026-12-24 05:38:53]     GSE269826_family.soft.gz: 0.0 MiB (12.9 MiB/s)
+[2026-12-24 05:38:53]     -> verified; md5=5685c4258cbeea4911a6d6051dc2db4b; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:38:53] Wrote D:\KIRC_IJMS\data\raw\scRNA\metadata\scrna_download_results.json
+[2026-12-24 05:38:53] GSE269826: 3 records, 3 downloaded, ~0.0 MiB
+[2026-12-24 05:38:53] GSE159115: 7 records, 7 downloaded, ~116.2 MiB
+[2026-12-24 05:38:53] GSE207493: 4 records, 3 downloaded, ~1423.5 MiB
+[2026-12-24 05:39:31] === GSE269826 [matrix] GSE269826-GPL24676_series_matrix.txt.gz
+[2026-12-24 05:39:32]     -> verified; md5=98934f572ec46b0d7081a3d7cda8b5f7; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:39:32] === GSE269826 [matrix] GSE269826-GPL30173_series_matrix.txt.gz
+[2026-12-24 05:39:32]     -> verified; md5=25a3987d87a84da689c842b8710fb0bc; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:39:32] === GSE269826 [soft] GSE269826_family.soft.gz
+[2026-12-24 05:39:33]     -> verified; md5=5685c4258cbeea4911a6d6051dc2db4b; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:39:33] === GSE269826 [suppl] GSE269826_Cultured.rds.gz
+[2026-12-24 05:39:58]     GSE269826_Cultured.rds.gz: 64.0 MiB (2.8 MiB/s)
+[2026-12-24 05:40:05]     GSE269826_Cultured.rds.gz: 128.0 MiB (4.3 MiB/s)
+[2026-12-24 05:40:11]     GSE269826_Cultured.rds.gz: 192.0 MiB (5.5 MiB/s)
+[2026-12-24 05:40:17]     GSE269826_Cultured.rds.gz: 256.0 MiB (6.2 MiB/s)
+[2026-12-24 05:40:23]     GSE269826_Cultured.rds.gz: 320.0 MiB (6.8 MiB/s)
+[2026-12-24 05:40:29]     GSE269826_Cultured.rds.gz: 384.0 MiB (7.2 MiB/s)
+[2026-12-24 05:40:34]     GSE269826_Cultured.rds.gz: 448.0 MiB (7.7 MiB/s)
+[2026-12-24 05:40:38]     GSE269826_Cultured.rds.gz: 512.0 MiB (8.2 MiB/s)
+[2026-12-24 05:40:54]     -> verified; md5=5a7fa76e8a8540511f0c0b19f53f673e; RDS open ok; class=Seurat genes=36601 cells=16788 meta=74
+[2026-12-24 05:40:54] === GSE269826 [suppl] GSE269826_Cultured_epithelial_T17_ccRCC_reclustered.rds.gz
+[2026-12-24 05:41:23]     GSE269826_Cultured_epithelial_T17_ccRCC_reclustered.rds.gz: 64.0 MiB (2.4 MiB/s)
+[2026-12-24 05:41:32]     -> verified; md5=0e28a26dc0ba713a55a876a9f7f0f8fa; RDS open ok; class=Seurat genes=36601 cells=3435 meta=69
+[2026-12-24 05:41:32] === GSE269826 [suppl] GSE269826_Cultured_epithelial_T3_ccRCC_reclustered.rds.gz
+[2026-12-24 05:41:43]     -> verified; md5=974f11514e4581768e8d915c26d15264; RDS open ok; class=Seurat genes=36601 cells=1116 meta=69
+[2026-12-24 05:41:43] === GSE269826 [suppl] GSE269826_Freshbiopsies.rds.gz
+[2026-12-24 05:49:39]     GSE269826_Freshbiopsies.rds.gz: 64.0 MiB (0.1 MiB/s)
+[2026-12-24 05:56:03] === GSE269826 [matrix] GSE269826-GPL24676_series_matrix.txt.gz
+[2026-12-24 05:56:04]     -> verified; md5=98934f572ec46b0d7081a3d7cda8b5f7; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:56:04] === GSE269826 [matrix] GSE269826-GPL30173_series_matrix.txt.gz
+[2026-12-24 05:56:05]     -> verified; md5=25a3987d87a84da689c842b8710fb0bc; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:56:05] === GSE269826 [soft] GSE269826_family.soft.gz
+[2026-12-24 05:56:06]     -> verified; md5=5685c4258cbeea4911a6d6051dc2db4b; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 05:56:06] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T18A_ccRCC_reclustered.rds.gz
+[2026-12-24 05:56:15]     -> verified; md5=d6d9d21c49eed71185a3920f96f7f70a; RDS open ok; class=Seurat genes=36601 cells=966 meta=85
+[2026-12-24 05:56:15] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_N30_proximal_reclustered.rds.gz
+[2026-12-24 05:56:24]     -> verified; md5=dd9a0ce1334dd7a9976dd46db5c7b72e; RDS open ok; class=Seurat genes=36601 cells=1021 meta=61
+[2026-12-24 05:56:24] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T32_ccRCC_reclustered.rds.gz
+[2026-12-24 05:59:48]     -> verified; md5=c94e6d6f0a0ce0cf623a3b348f00882c; RDS open ok; class=Seurat genes=36601 cells=756 meta=93
+[2026-12-24 05:59:48] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T24_ccRCC_reclustered.rds.gz
+[2026-12-24 06:00:12]     -> verified; md5=7a1df35ae444f77e4bd94a8d112aaab0; RDS open ok; class=Seurat genes=36601 cells=1044 meta=119
+[2026-12-24 06:00:12] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T31_ccRCC_reclustered.rds.gz
+[2026-12-24 06:00:31]     -> verified; md5=63c59a9a4a9815d854a48afefa96cabd; RDS open ok; class=Seurat genes=36601 cells=854 meta=96
+[2026-12-24 06:00:31] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_N29_proximal_reclustered.rds.gz
+[2026-12-24 06:01:30]     -> verified; md5=1cff3682d111854ab338bb41299804ae; RDS open ok; class=Seurat genes=36601 cells=1340 meta=61
+[2026-12-24 06:01:30] === GSE269826 [suppl] GSE269826_Freshbiopsies_Tcells_ccRCC_and_normal_reclustered.rds.gz
+[2026-12-24 06:01:42]     -> verified; md5=f7b996fde786d569a5333c4a7cc3a2bd; RDS open ok; class=Seurat genes=36601 cells=4889 meta=24
+[2026-12-24 06:01:42] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_N18_proximal_reclustered.rds.gz
+[2026-12-24 06:01:53]     -> verified; md5=a6ec510435e3a39e81b1deb811fa621b; RDS open ok; class=Seurat genes=36601 cells=1647 meta=61
+[2026-12-24 06:01:53] === GSE269826 [suppl] GSE269826_Freshbiopsies_macrophages_ccRCC_and_normal_reclustered.rds.gz
+[2026-12-24 06:02:21]     -> verified; md5=17d46503fe890f5b43628a7570de9178; RDS open ok; class=Seurat genes=36601 cells=4142 meta=24
+[2026-12-24 06:02:21] === GSE269826 [suppl] GSE269826_Cultured_epithelial_T3_ccRCC_reclustered.rds.gz
+[2026-12-24 06:02:27]     -> verified; md5=974f11514e4581768e8d915c26d15264; RDS open ok; class=Seurat genes=36601 cells=1116 meta=69
+[2026-12-24 06:02:27] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T30_ccRCC_reclustered.rds.gz
+[2026-12-24 06:02:46]     -> verified; md5=e652af2857c17805b7b00816b121a2e5; RDS open ok; class=Seurat genes=36601 cells=1935 meta=88
+[2026-12-24 06:02:46] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T18B_ccRCC_reclustered.rds.gz
+[2026-12-24 06:03:01]     -> verified; md5=9e997de903af1dd627df553c202eea26; RDS open ok; class=Seurat genes=36601 cells=2229 meta=90
+[2026-12-24 06:03:01] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T25_ccRCC_reclustered.rds.gz
+[2026-12-24 06:03:27]     GSE269826_Freshbiopsies_epithelial_T25_ccRCC_reclustered.rds.gz: 64.0 MiB (2.7 MiB/s)
+[2026-12-24 06:03:34]     -> verified; md5=ef79d398469c021cdc046ab0d0cd7ca4; RDS open ok; class=Seurat genes=36601 cells=3134 meta=113
+[2026-12-24 06:03:34] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T23_RO_reclustered.rds.gz
+[2026-12-24 06:14:55] === GSE269826 [matrix] GSE269826-GPL24676_series_matrix.txt.gz
+[2026-12-24 06:14:56]     -> verified; md5=98934f572ec46b0d7081a3d7cda8b5f7; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 06:14:56] === GSE269826 [matrix] GSE269826-GPL30173_series_matrix.txt.gz
+[2026-12-24 06:14:57]     -> verified; md5=25a3987d87a84da689c842b8710fb0bc; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 06:14:57] === GSE269826 [soft] GSE269826_family.soft.gz
+[2026-12-24 06:14:58]     -> verified; md5=5685c4258cbeea4911a6d6051dc2db4b; gzip decompressed; integrity ok (text/metadata)
+[2026-12-24 06:14:58] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T18A_ccRCC_reclustered.rds.gz
+[2026-12-24 06:15:02]     -> verified; md5=d6d9d21c49eed71185a3920f96f7f70a; RDS open ok; class=Seurat genes=36601 cells=966 meta=85
+[2026-12-24 06:15:02] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_N30_proximal_reclustered.rds.gz
+[2026-12-24 06:15:07]     -> verified; md5=dd9a0ce1334dd7a9976dd46db5c7b72e; RDS open ok; class=Seurat genes=36601 cells=1021 meta=61
+[2026-12-24 06:15:07] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T32_ccRCC_reclustered.rds.gz
+[2026-12-24 06:15:12]     -> verified; md5=c94e6d6f0a0ce0cf623a3b348f00882c; RDS open ok; class=Seurat genes=36601 cells=756 meta=93
+[2026-12-24 06:15:12] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T24_ccRCC_reclustered.rds.gz
+[2026-12-24 06:15:17]     -> verified; md5=7a1df35ae444f77e4bd94a8d112aaab0; RDS open ok; class=Seurat genes=36601 cells=1044 meta=119
+[2026-12-24 06:15:17] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T31_ccRCC_reclustered.rds.gz
+[2026-12-24 06:15:22]     -> verified; md5=63c59a9a4a9815d854a48afefa96cabd; RDS open ok; class=Seurat genes=36601 cells=854 meta=96
+[2026-12-24 06:15:22] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_N29_proximal_reclustered.rds.gz
+[2026-12-24 06:15:27]     -> verified; md5=1cff3682d111854ab338bb41299804ae; RDS open ok; class=Seurat genes=36601 cells=1340 meta=61
+[2026-12-24 06:15:27] === GSE269826 [suppl] GSE269826_Freshbiopsies_Tcells_ccRCC_and_normal_reclustered.rds.gz
+[2026-12-24 06:15:32]     -> verified; md5=f7b996fde786d569a5333c4a7cc3a2bd; RDS open ok; class=Seurat genes=36601 cells=4889 meta=24
+[2026-12-24 06:15:32] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_N18_proximal_reclustered.rds.gz
+[2026-12-24 06:15:37]     -> verified; md5=a6ec510435e3a39e81b1deb811fa621b; RDS open ok; class=Seurat genes=36601 cells=1647 meta=61
+[2026-12-24 06:15:37] === GSE269826 [suppl] GSE269826_Freshbiopsies_macrophages_ccRCC_and_normal_reclustered.rds.gz
+[2026-12-24 06:15:43]     -> verified; md5=17d46503fe890f5b43628a7570de9178; RDS open ok; class=Seurat genes=36601 cells=4142 meta=24
+[2026-12-24 06:15:43] === GSE269826 [suppl] GSE269826_Cultured_epithelial_T3_ccRCC_reclustered.rds.gz
+[2026-12-24 06:15:48]     -> verified; md5=974f11514e4581768e8d915c26d15264; RDS open ok; class=Seurat genes=36601 cells=1116 meta=69
+[2026-12-24 06:15:48] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T30_ccRCC_reclustered.rds.gz
+[2026-12-24 06:15:53]     -> verified; md5=e652af2857c17805b7b00816b121a2e5; RDS open ok; class=Seurat genes=36601 cells=1935 meta=88
+[2026-12-24 06:15:53] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T18B_ccRCC_reclustered.rds.gz
+[2026-12-24 06:15:59]     -> verified; md5=9e997de903af1dd627df553c202eea26; RDS open ok; class=Seurat genes=36601 cells=2229 meta=90
+[2026-12-24 06:15:59] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T25_ccRCC_reclustered.rds.gz
+[2026-12-24 06:16:05]     -> verified; md5=ef79d398469c021cdc046ab0d0cd7ca4; RDS open ok; class=Seurat genes=36601 cells=3134 meta=113
+[2026-12-24 06:16:05] === GSE269826 [suppl] GSE269826_Freshbiopsies_epithelial_T23_RO_reclustered.rds.gz
+[2026-12-24 06:21:11]     GSE269826_Freshbiopsies_epithelial_T23_RO_reclustered.rds.gz: 64.0 MiB (0.2 MiB/s)
+[2026-12-24 06:24:35] Parallel run: 8 normal file(s), 1 ranged file(s); already verified excluded.
+[2026-12-24 06:24:35] === [normal] GSE269826_Cultured.rds.gz
+[2026-12-24 06:24:35] === [normal] GSE269826_Cultured_epithelial_T17_ccRCC_reclustered.rds.gz
+[2026-12-24 06:24:35] === [normal] GSE269826_Freshbiopsies_endothelial_ccRCC_and_normal_reclustered.rds.gz
+[2026-12-24 06:24:42]     -> verified; md5=0e28a26dc0ba713a55a876a9f7f0f8fa; RDS open ok; class=Seurat genes=36601 cells=3435 meta=69
+[2026-12-24 06:24:42] === [normal] GSE269826_Freshbiopsies_epithelial_T22_pRCC_reclustered.rds.gz
+[2026-12-24 06:24:50]     GSE269826_Freshbiopsies_endothelial_ccRCC_and_normal_reclustered.rds.gz: 64.0 MiB (4.7 MiB/s)
+[2026-12-24 06:24:52]     -> verified; md5=5a7fa76e8a8540511f0c0b19f53f673e; RDS open ok; class=Seurat genes=36601 cells=16788 meta=74
+[2026-12-24 06:24:52] === [normal] GSE269826_Freshbiopsies_epithelial_T23_RO_reclustered.rds.gz
+[2026-12-24 06:24:58]     GSE269826_Freshbiopsies_endothelial_ccRCC_and_normal_reclustered.rds.gz: 128.0 MiB (5.9 MiB/s)
+[2026-12-24 06:25:00]     GSE269826_Freshbiopsies_epithelial_T22_pRCC_reclustered.rds.gz: 64.0 MiB (4.0 MiB/s)
+[2026-12-24 06:25:06]     GSE269826_Freshbiopsies_endothelial_ccRCC_and_normal_reclustered.rds.gz: 192.0 MiB (6.4 MiB/s)
+[2026-12-24 06:25:07]     -> verified; md5=20f3cb5dae2185a18b2ee9572b3db442; RDS open ok; class=Seurat genes=36601 cells=3486 meta=88
+[2026-12-24 06:25:07] === [normal] GSE269826_Freshbiopsies_epithelial_T33_ccRCC_reclustered.rds.gz
+[2026-12-24 06:25:14]     GSE269826_Freshbiopsies_epithelial_T22_pRCC_reclustered.rds.gz: 128.0 MiB (4.2 MiB/s)
+[2026-12-24 06:25:17]     GSE269826_Freshbiopsies_epithelial_T33_ccRCC_reclustered.rds.gz: 64.0 MiB (7.9 MiB/s)
+[2026-12-24 06:25:23]     -> verified; md5=a7f1018f1b7fa384fb8f0cafe2ccf072; RDS open ok; class=Seurat genes=36601 cells=18163 meta=31
+[2026-12-24 06:25:23] === [normal] GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz
+[2026-12-24 06:25:24]     GSE269826_Freshbiopsies_epithelial_T33_ccRCC_reclustered.rds.gz: 128.0 MiB (8.8 MiB/s)
+[2026-12-24 06:25:30]     GSE269826_Freshbiopsies_epithelial_T33_ccRCC_reclustered.rds.gz: 192.0 MiB (9.3 MiB/s)
+[2026-12-24 06:25:38]     GSE269826_Freshbiopsies_epithelial_T33_ccRCC_reclustered.rds.gz: 256.0 MiB (8.7 MiB/s)
+[2026-12-24 06:25:39]     GSE269826_Freshbiopsies_epithelial_T22_pRCC_reclustered.rds.gz: 192.0 MiB (3.5 MiB/s)
+[2026-12-24 06:25:42]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 64.0 MiB (3.8 MiB/s)
+[2026-12-24 06:25:47]     GSE269826_Freshbiopsies_epithelial_T33_ccRCC_reclustered.rds.gz: 320.0 MiB (8.4 MiB/s)
+[2026-12-24 06:25:56]     GSE269826_Freshbiopsies_epithelial_T33_ccRCC_reclustered.rds.gz: 384.0 MiB (8.1 MiB/s)
+[2026-12-24 06:25:57]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 128.0 MiB (4.0 MiB/s)
+[2026-12-24 06:26:01]     GSE269826_Freshbiopsies_epithelial_T22_pRCC_reclustered.rds.gz: 256.0 MiB (3.3 MiB/s)
+[2026-12-24 06:26:07]     -> verified; md5=954dea2110450ca79617f76a3bdd0dd3; RDS open ok; class=Seurat genes=36601 cells=15206 meta=112
+[2026-12-24 06:26:07] === [normal] GSE269826_Freshbiopsies_pericytes_ccRCC_and_normal_reclustered.rds.gz
+[2026-12-24 06:26:11]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 192.0 MiB (4.2 MiB/s)
+[2026-12-24 06:26:17]     GSE269826_Freshbiopsies_pericytes_ccRCC_and_normal_reclustered.rds.gz: 64.0 MiB (8.2 MiB/s)
+[2026-12-24 06:26:25]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 256.0 MiB (4.3 MiB/s)
+[2026-12-24 06:26:25]     GSE269826_Freshbiopsies_pericytes_ccRCC_and_normal_reclustered.rds.gz: 128.0 MiB (8.1 MiB/s)
+[2026-12-24 06:26:32]     GSE269826_Freshbiopsies_epithelial_T22_pRCC_reclustered.rds.gz: 320.0 MiB (3.0 MiB/s)
+[2026-12-24 06:26:40]     -> verified; md5=8c54a4df57a69024c0668f0fc1f99ac4; RDS open ok; class=Seurat genes=36601 cells=15522 meta=30
+[2026-12-24 06:26:41]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 320.0 MiB (4.2 MiB/s)
+[2026-12-24 06:26:50]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 384.0 MiB (4.5 MiB/s)
+[2026-12-24 06:26:52]     -> verified; md5=978f4a509ce952b0fe8042075cf38c95; RDS open ok; class=Seurat genes=36601 cells=15961 meta=106
+[2026-12-24 06:26:56]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 448.0 MiB (5.0 MiB/s)
+[2026-12-24 06:27:01]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 512.0 MiB (5.3 MiB/s)
+[2026-12-24 06:27:06]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 576.0 MiB (5.7 MiB/s)
+[2026-12-24 06:27:11]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 640.0 MiB (6.0 MiB/s)
+[2026-12-24 06:27:17]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 704.0 MiB (6.3 MiB/s)
+[2026-12-24 06:27:21]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 768.0 MiB (6.6 MiB/s)
+[2026-12-24 06:27:25]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 832.0 MiB (6.9 MiB/s)
+[2026-12-24 06:27:32]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 896.0 MiB (7.1 MiB/s)
+[2026-12-24 06:27:37]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 960.0 MiB (7.3 MiB/s)
+[2026-12-24 06:27:42]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 1024.0 MiB (7.5 MiB/s)
+[2026-12-24 06:27:47]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 1088.0 MiB (7.7 MiB/s)
+[2026-12-24 06:27:52]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 1152.0 MiB (7.9 MiB/s)
+[2026-12-24 06:27:57]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 1216.0 MiB (8.0 MiB/s)
+[2026-12-24 06:28:01]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 1280.0 MiB (8.2 MiB/s)
+[2026-12-24 06:28:07]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 1344.0 MiB (8.3 MiB/s)
+[2026-12-24 06:28:12]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 1408.0 MiB (8.4 MiB/s)
+[2026-12-24 06:28:17]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 1472.0 MiB (8.6 MiB/s)
+[2026-12-24 06:28:21]     GSE269826_Freshbiopsies_epithelial_reclustered.rds.gz: 1536.0 MiB (8.7 MiB/s)
+[2026-12-24 06:28:57]     -> verified; md5=d78266d117395ad284762c70a353dccd; RDS open ok; class=Seurat genes=36601 cells=64986 meta=73
+[2026-12-24 06:28:57] === [ranged] GSE269826_Freshbiopsies.rds.gz
+[2026-12-24 06:28:58]     remote size=3265363317 bytes; Accept-Ranges=bytes
+[2026-12-24 06:30:07]     seg 7 attempt 1/5 failed: ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(168136704 bytes read, 100298752 more expected)', IncompleteRead(168136704 bytes read, 100298752 more expected)))
+[2026-12-24 06:30:07]     seg 5 attempt 1/5 failed: ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(134471680 bytes read, 133963776 more expected)', IncompleteRead(134471680 bytes read, 133963776 more expected)))
+[2026-12-24 06:30:07]     seg 4 attempt 1/5 failed: ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(182038528 bytes read, 86396928 more expected)', IncompleteRead(182038528 bytes read, 86396928 more expected)))
+[2026-12-24 06:30:07]     seg 0 attempt 1/5 failed: ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(162643968 bytes read, 105791488 more expected)', IncompleteRead(162643968 bytes read, 105791488 more expected)))
+[2026-12-24 06:30:08]     seg 2 attempt 1/5 failed: ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(113762304 bytes read, 154673152 more expected)', IncompleteRead(113762304 bytes read, 154673152 more expected)))
+[2026-12-24 06:30:08]     seg 3 attempt 1/5 failed: ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(104980480 bytes read, 163454976 more expected)', IncompleteRead(104980480 bytes read, 163454976 more expected)))
+[2026-12-24 06:30:09]     seg 1 attempt 1/5 failed: ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(5627904 bytes read, 262807552 more expected)', IncompleteRead(5627904 bytes read, 262807552 more expected)))
+[2026-12-24 06:30:09]     seg 6 attempt 1/5 failed: ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(6131712 bytes read, 262303744 more expected)', IncompleteRead(6131712 bytes read, 262303744 more expected)))
+[2026-12-24 06:30:13]     seg 7 attempt 2/5 failed: OSError('seg 7: got 990, expected 268435456')
+[2026-12-24 06:30:13]     seg 5 attempt 2/5 failed: OSError('seg 5: got 990, expected 268435456')
+[2026-12-24 06:30:13]     seg 4 attempt 2/5 failed: OSError('seg 4: got 990, expected 268435456')
+[2026-12-24 06:30:13]     seg 0 attempt 2/5 failed: OSError('seg 0: got 990, expected 268435456')
+[2026-12-24 06:30:13]     seg 2 attempt 2/5 failed: OSError('seg 2: got 990, expected 268435456')
+[2026-12-24 06:30:14]     seg 3 attempt 2/5 failed: OSError('seg 3: got 990, expected 268435456')
+[2026-12-24 06:30:15]     seg 1 attempt 2/5 failed: OSError('seg 1: got 990, expected 268435456')
+[2026-12-24 06:30:15]     seg 6 attempt 2/5 failed: OSError('seg 6: got 990, expected 268435456')
+[2026-12-24 06:30:24]     seg 7 attempt 3/5 failed: OSError('seg 7: got 990, expected 268435456')
+[2026-12-24 06:30:24]     seg 5 attempt 3/5 failed: OSError('seg 5: got 990, expected 268435456')
+[2026-12-24 06:30:24]     seg 4 attempt 3/5 failed: OSError('seg 4: got 990, expected 268435456')
+[2026-12-24 06:30:24]     seg 0 attempt 3/5 failed: OSError('seg 0: got 990, expected 268435456')
+[2026-12-24 06:30:24]     seg 2 attempt 3/5 failed: OSError('seg 2: got 990, expected 268435456')
+[2026-12-24 06:30:24]     seg 3 attempt 3/5 failed: OSError('seg 3: got 990, expected 268435456')
+[2026-12-24 06:30:26]     seg 1 attempt 3/5 failed: OSError('seg 1: got 990, expected 268435456')
+[2026-12-24 06:30:26]     seg 6 attempt 3/5 failed: OSError('seg 6: got 990, expected 268435456')
+[2026-12-24 06:30:39]     seg 7 attempt 4/5 failed: OSError('seg 7: got 990, expected 268435456')
+[2026-12-24 06:30:39]     seg 5 attempt 4/5 failed: OSError('seg 5: got 990, expected 268435456')
+[2026-12-24 06:30:40]     seg 4 attempt 4/5 failed: OSError('seg 4: got 990, expected 268435456')
+[2026-12-24 06:30:40]     seg 0 attempt 4/5 failed: OSError('seg 0: got 990, expected 268435456')
+[2026-12-24 06:30:40]     seg 2 attempt 4/5 failed: OSError('seg 2: got 990, expected 268435456')
+[2026-12-24 06:30:40]     seg 3 attempt 4/5 failed: OSError('seg 3: got 990, expected 268435456')
+[2026-12-24 06:30:42]     seg 1 attempt 4/5 failed: OSError('seg 1: got 990, expected 268435456')
+[2026-12-24 06:30:42]     seg 6 attempt 4/5 failed: OSError('seg 6: got 990, expected 268435456')
+[2026-12-24 06:31:00]     seg 7 attempt 5/5 failed: OSError('seg 7: got 990, expected 268435456')
+[2026-12-24 06:31:00]     seg 5 attempt 5/5 failed: OSError('seg 5: got 990, expected 268435456')
+[2026-12-24 06:31:01]     seg 4 attempt 5/5 failed: OSError('seg 4: got 990, expected 268435456')
+[2026-12-24 06:31:01]     seg 0 attempt 5/5 failed: OSError('seg 0: got 990, expected 268435456')
+[2026-12-24 06:31:01]     seg 2 attempt 5/5 failed: OSError('seg 2: got 990, expected 268435456')
+[2026-12-24 06:31:01]     seg 3 attempt 5/5 failed: OSError('seg 3: got 990, expected 268435456')
+[2026-12-24 06:31:03]     seg 1 attempt 5/5 failed: OSError('seg 1: got 990, expected 268435456')
+[2026-12-24 06:31:03]     seg 6 attempt 5/5 failed: OSError('seg 6: got 990, expected 268435456')
+[2026-12-24 06:31:25]     GSE269826_Freshbiopsies.rds.gz segment 8/13 FAILED: OSError('seg 7: got 990, expected 268435456')
+[2026-12-24 06:31:25]     GSE269826_Freshbiopsies.rds.gz segment 6/13 FAILED: OSError('seg 5: got 990, expected 268435456')
+[2026-12-24 06:31:26]     GSE269826_Freshbiopsies.rds.gz segment 5/13 FAILED: OSError('seg 4: got 990, expected 268435456')
+[2026-12-24 06:31:26]     GSE269826_Freshbiopsies.rds.gz segment 1/13 FAILED: OSError('seg 0: got 990, expected 268435456')
+[2026-12-24 06:31:26]     GSE269826_Freshbiopsies.rds.gz segment 3/13 FAILED: OSError('seg 2: got 990, expected 268435456')
+[2026-12-24 06:31:26]     GSE269826_Freshbiopsies.rds.gz segment 4/13 FAILED: OSError('seg 3: got 990, expected 268435456')
+[2026-12-24 06:31:26]     seg 8 attempt 1/5 failed: OSError('seg 8: got 990, expected 268435456')
+[2026-12-24 06:31:26]     seg 9 attempt 1/5 failed: OSError('seg 9: got 990, expected 268435456')
+[2026-12-24 06:31:26]     seg 10 attempt 1/5 failed: OSError('seg 10: got 990, expected 268435456')
+[2026-12-24 06:31:27]     seg 11 attempt 1/5 failed: OSError('seg 11: got 990, expected 268435456')
+[2026-12-24 06:31:27]     seg 12 attempt 1/5 failed: OSError('seg 12: got 990, expected 44137845')
+[2026-12-24 06:31:28]     GSE269826_Freshbiopsies.rds.gz segment 2/13 FAILED: OSError('seg 1: got 990, expected 268435456')
+[2026-12-24 06:31:28]     GSE269826_Freshbiopsies.rds.gz segment 7/13 FAILED: OSError('seg 6: got 990, expected 268435456')
+[2026-12-24 06:31:31]     seg 8 attempt 2/5 failed: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[2026-12-24 06:31:32]     seg 11 attempt 2/5 failed: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[2026-12-24 06:31:32]     seg 9 attempt 2/5 failed: OSError('seg 9: got 990, expected 268435456')
+[2026-12-24 06:31:32]     seg 10 attempt 2/5 failed: OSError('seg 10: got 990, expected 268435456')
+[2026-12-24 06:31:33]     seg 12 attempt 2/5 failed: OSError('seg 12: got 990, expected 44137845')
+[2026-12-24 06:31:42]     seg 8 attempt 3/5 failed: OSError('seg 8: got 990, expected 268435456')
+[2026-12-24 06:31:43]     seg 11 attempt 3/5 failed: OSError('seg 11: got 990, expected 268435456')
+[2026-12-24 06:31:43]     seg 9 attempt 3/5 failed: OSError('seg 9: got 990, expected 268435456')
+[2026-12-24 06:31:43]     seg 10 attempt 3/5 failed: OSError('seg 10: got 990, expected 268435456')
+[2026-12-24 06:31:44]     seg 12 attempt 3/5 failed: OSError('seg 12: got 990, expected 44137845')
+[2026-12-24 06:31:58]     seg 8 attempt 4/5 failed: OSError('seg 8: got 990, expected 268435456')
+[2026-12-24 06:31:58]     seg 11 attempt 4/5 failed: OSError('seg 11: got 990, expected 268435456')
+[2026-12-24 06:31:59]     seg 9 attempt 4/5 failed: OSError('seg 9: got 990, expected 268435456')
+[2026-12-24 06:31:59]     seg 10 attempt 4/5 failed: OSError('seg 10: got 990, expected 268435456')
+[2026-12-24 06:31:59]     seg 12 attempt 4/5 failed: OSError('seg 12: got 990, expected 44137845')
+[2026-12-24 06:38:51] Parallel run: 0 normal file(s), 1 ranged file(s); already verified excluded.
+[2026-12-24 06:38:51] === [ranged] GSE269826_Freshbiopsies.rds.gz
+[2026-12-24 06:38:52]     remote size=3265363317 bytes; Accept-Ranges=bytes
+[2026-12-24 06:39:02]     GSE269826_Freshbiopsies.rds.gz segment 1/49 done (64.0 MiB)
+[2026-12-24 06:39:05]     GSE269826_Freshbiopsies.rds.gz segment 3/49 done (64.0 MiB)
+[2026-12-24 06:40:14]     GSE269826_Freshbiopsies.rds.gz segment 4/49 done (64.0 MiB)
+[2026-12-24 06:40:22]     GSE269826_Freshbiopsies.rds.gz segment 6/49 done (64.0 MiB)
+[2026-12-24 06:40:29]     GSE269826_Freshbiopsies.rds.gz segment 7/49 done (64.0 MiB)
+[2026-12-24 06:40:33]     seg 4 attempt 1/6 failed: ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='ftp.ncbi.nlm.nih.gov', port=443): Read timed out."))
+[2026-12-24 06:40:36]     GSE269826_Freshbiopsies.rds.gz segment 8/49 done (64.0 MiB)
+[2026-12-24 06:40:46]     GSE269826_Freshbiopsies.rds.gz segment 9/49 done (64.0 MiB)
+[2026-12-24 06:40:54]     GSE269826_Freshbiopsies.rds.gz segment 5/49 done (64.0 MiB)
+[2026-12-24 06:41:05]     GSE269826_Freshbiopsies.rds.gz segment 11/49 done (64.0 MiB)
+[2026-12-24 06:41:15]     GSE269826_Freshbiopsies.rds.gz segment 12/49 done (64.0 MiB)
+[2026-12-24 06:41:22]     GSE269826_Freshbiopsies.rds.gz segment 13/49 done (64.0 MiB)
+[2026-12-24 06:41:30]     GSE269826_Freshbiopsies.rds.gz segment 14/49 done (64.0 MiB)
+[2026-12-24 06:41:39]     GSE269826_Freshbiopsies.rds.gz segment 15/49 done (64.0 MiB)
+[2026-12-24 06:49:29]     GSE269826_Freshbiopsies.rds.gz segment 2/49 done (64.0 MiB)
+[2026-12-24 06:49:43]     GSE269826_Freshbiopsies.rds.gz segment 17/49 done (64.0 MiB)
+[2026-12-24 06:49:48]     GSE269826_Freshbiopsies.rds.gz segment 10/49 done (64.0 MiB)
+[2026-12-24 06:49:55]     GSE269826_Freshbiopsies.rds.gz segment 19/49 done (64.0 MiB)
+[2026-12-24 06:50:04]     GSE269826_Freshbiopsies.rds.gz segment 20/49 done (64.0 MiB)
+[2026-12-24 06:50:09]     GSE269826_Freshbiopsies.rds.gz segment 18/49 done (64.0 MiB)
+[2026-12-24 06:50:16]     GSE269826_Freshbiopsies.rds.gz segment 21/49 done (64.0 MiB)
+[2026-12-24 06:50:23]     GSE269826_Freshbiopsies.rds.gz segment 22/49 done (64.0 MiB)
+[2026-12-24 06:50:25]     GSE269826_Freshbiopsies.rds.gz segment 23/49 done (64.0 MiB)
+[2026-12-24 06:50:33]     GSE269826_Freshbiopsies.rds.gz segment 25/49 done (64.0 MiB)
+[2026-12-24 06:50:46]     GSE269826_Freshbiopsies.rds.gz segment 16/49 done (64.0 MiB)
+[2026-12-24 06:52:28]     GSE269826_Freshbiopsies.rds.gz segment 26/49 done (64.0 MiB)
+[2026-12-24 06:52:38]     GSE269826_Freshbiopsies.rds.gz segment 24/49 done (64.0 MiB)
+[2026-12-24 06:52:56]     GSE269826_Freshbiopsies.rds.gz segment 29/49 done (64.0 MiB)
+[2026-12-24 06:53:13]     GSE269826_Freshbiopsies.rds.gz segment 27/49 done (64.0 MiB)
+[2026-12-24 06:53:14]     GSE269826_Freshbiopsies.rds.gz segment 30/49 done (64.0 MiB)
+[2026-12-24 06:53:32]     GSE269826_Freshbiopsies.rds.gz segment 31/49 done (64.0 MiB)
+[2026-12-24 06:53:34]     GSE269826_Freshbiopsies.rds.gz segment 32/49 done (64.0 MiB)
+[2026-12-24 06:53:51]     GSE269826_Freshbiopsies.rds.gz segment 33/49 done (64.0 MiB)
+[2026-12-24 06:53:53]     GSE269826_Freshbiopsies.rds.gz segment 34/49 done (64.0 MiB)
+[2026-12-24 06:54:11]     GSE269826_Freshbiopsies.rds.gz segment 35/49 done (64.0 MiB)
+[2026-12-24 06:54:12]     GSE269826_Freshbiopsies.rds.gz segment 36/49 done (64.0 MiB)
+[2026-12-24 06:54:30]     GSE269826_Freshbiopsies.rds.gz segment 37/49 done (64.0 MiB)
+[2026-12-24 06:54:49]     GSE269826_Freshbiopsies.rds.gz segment 39/49 done (64.0 MiB)
+[2026-12-24 06:55:07]     GSE269826_Freshbiopsies.rds.gz segment 40/49 done (64.0 MiB)
+[2026-12-24 07:04:53]     seg 40 attempt 1/6 failed: ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='ftp.ncbi.nlm.nih.gov', port=443): Read timed out."))
+[2026-12-24 07:04:55]     seg 27 attempt 1/6 failed: ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='ftp.ncbi.nlm.nih.gov', port=443): Read timed out."))
+[2026-12-24 07:04:58]     seg 37 attempt 2/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:04:58]     seg 40 attempt 2/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:05:00]     seg 27 attempt 2/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:05:08]     seg 40 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:05:08]     seg 37 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:05:10]     seg 27 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:05:23]     seg 37 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:05:23]     seg 40 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:05:25]     seg 27 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:05:43]     seg 37 attempt 5/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:05:45]     seg 27 attempt 5/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:08]     seg 37 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:08]     seg 40 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:10]     seg 27 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:38]     GSE269826_Freshbiopsies.rds.gz segment 41/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:38]     GSE269826_Freshbiopsies.rds.gz segment 38/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:38]     seg 42 attempt 1/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:38]     seg 41 attempt 1/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:40]     GSE269826_Freshbiopsies.rds.gz segment 28/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:40]     seg 43 attempt 1/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:43]     seg 42 attempt 2/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:45]     seg 43 attempt 2/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:53]     seg 42 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:53]     seg 41 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:06:55]     seg 43 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:07:08]     seg 42 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:07:08]     seg 41 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:07:10]     seg 43 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:07:28]     seg 42 attempt 5/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:07:28]     seg 41 attempt 5/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:07:30]     seg 43 attempt 5/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:07:53]     seg 42 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:07:53]     seg 41 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:07:55]     seg 43 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:23]     GSE269826_Freshbiopsies.rds.gz segment 43/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:23]     GSE269826_Freshbiopsies.rds.gz segment 42/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:23]     seg 44 attempt 1/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:23]     seg 45 attempt 1/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:25]     GSE269826_Freshbiopsies.rds.gz segment 44/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:25]     seg 46 attempt 1/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:28]     seg 45 attempt 2/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:30]     seg 46 attempt 2/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:38]     seg 45 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:40]     seg 46 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:53]     seg 44 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:08:55]     seg 46 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:09:13]     seg 44 attempt 5/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:09:15]     seg 46 attempt 5/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:09:38]     seg 45 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:09:41]     seg 46 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:08]     GSE269826_Freshbiopsies.rds.gz segment 46/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:08]     GSE269826_Freshbiopsies.rds.gz segment 45/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:08]     seg 48 attempt 1/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:08]     seg 47 attempt 1/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:11]     GSE269826_Freshbiopsies.rds.gz segment 47/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:13]     seg 48 attempt 2/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:23]     seg 47 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:23]     seg 48 attempt 3/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:38]     seg 47 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:38]     seg 48 attempt 4/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:10:58]     seg 48 attempt 5/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:11:23]     seg 48 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:11:23]     seg 47 attempt 6/6 failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:11:53]     GSE269826_Freshbiopsies.rds.gz segment 49/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:11:53]     GSE269826_Freshbiopsies.rds.gz segment 48/49 FAILED: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Max retries exceeded with url: /geo/series/GSE269nnn/GSE269826/suppl/GSE269826_Freshbiopsies.rds.gz (Caused by NameResolutionError("HTTPSConnection(host=\'ftp.ncbi.nlm.nih.gov\', port=443): Failed to resolve \'ftp.ncbi.nlm.nih.gov\' ([Errno 11001] getaddrinfo failed)"))'))
+[2026-12-24 07:11:53] GSE269826 suppl status: {'verified': 21, 'skipped': 1}; total 22

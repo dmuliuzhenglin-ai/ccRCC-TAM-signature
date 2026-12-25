@@ -1,0 +1,7 @@
+suppressPackageStartupMessages(library(monocle3))
+cat("monocle3 version:", as.character(packageVersion("monocle3")), "\n")
+cat("---- preprocess_cds ----\n"); print(names(formals(preprocess_cds)))
+cat("---- align_cds ----\n"); print(names(formals(align_cds)))
+cat("---- reduce_dimension ----\n"); print(names(formals(reduce_dimension)))
+cat("---- order_cells ----\n"); print(names(formals(order_cells)))
+cat("---- new_cell_data_set ----\n"); print(names(formals(new_cell_data_set)))

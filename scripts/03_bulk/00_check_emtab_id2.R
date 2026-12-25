@@ -1,0 +1,8 @@
+em <- readRDS("D:/KIRC_IJMS/results/rds/bulk_emtab1980.rds")
+cat("EMTAB expr dim:", nrow(em$expr), "x", ncol(em$expr), "\n")
+cat("EMTAB colnames (first 15):\n")
+print(head(colnames(em$expr), 15))
+cat("meta cols:\n")
+print(colnames(em$meta))
+cat("meta head:\n")
+print(head(em$meta, 3))

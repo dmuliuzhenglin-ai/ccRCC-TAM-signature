@@ -1,0 +1,12 @@
+myeloid_annotation,seurat_clusters,median_pseudotime,n_cells
+Suppressive TAM,7,23.0713620975594,26
+Suppressive TAM,1,25.1896886220063,652
+Suppressive TAM,4,23.915630478608,475
+Inflammatory/resident TAM,2,5.63797345846773,514
+Suppressive TAM,3,17.6079139453631,483
+Inflammatory/resident TAM,5,12.9239815612532,470
+Suppressive TAM,0,22.6824129036762,850
+Inflammatory/resident TAM,6,0.0765960694868708,359
+Suppressive TAM,9,15.2434415932012,82
+Inflammatory/resident TAM,10,12.6818607548855,44
+Inflammatory/resident TAM,8,10.8033316868017,23

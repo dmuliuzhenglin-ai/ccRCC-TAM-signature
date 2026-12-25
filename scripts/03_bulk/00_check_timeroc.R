@@ -1,0 +1,8 @@
+suppressPackageStartupMessages({library(survival); library(timeROC)})
+set.seed(1)
+T <- rexp(80, 1/500); D <- rbinom(80, 1, 0.5); M <- rnorm(80)
+r <- timeROC(T, D, M, cause = 1, times = c(365, 1095), iid = TRUE)
+print(names(r))
+print(r$AUC)
+print(tryCatch(confint(r), error = function(e) e$message))
+print(ls(r))

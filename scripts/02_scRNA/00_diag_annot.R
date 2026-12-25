@@ -1,0 +1,21 @@
+suppressPackageStartupMessages({
+  library(RcisTarget)
+  library(data.table)
+})
+dbDir <- "C:/Users/19367/Desktop/小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究/data/cistarget"
+an <- importAnnotations(file.path(dbDir, "motifs-v9-nr.hgnc-m0.001-o0.0.tbl"))
+cat("class:", paste(class(an), collapse = ","), "\n")
+cat("dim:", dim(an), "\n")
+cat("colnames:", paste(colnames(an), collapse = " | "), "\n")
+cat("TF class:", class(an$TF), "\n")
+cat("TF length:", length(an$TF), "\n")
+cat("unique TF:", length(unique(an$TF)), "\n")
+cat("first 3 TF values:\n")
+print(head(an$TF, 3))
+cat("annotationSource class:", class(an$annotationSource), "\n")
+cat("annotationSource table:\n")
+print(table(as.character(an$annotationSource)))
+cat("direct-annotation unique TF count:",
+    length(unique(an$TF[an$annotationSource == "directAnnotation"])), "\n")
+cat("example direct TFs:\n")
+print(head(unique(an$TF[an$annotationSource == "directAnnotation"]), 20))

@@ -1,0 +1,39 @@
+[2026-12-24 03:39:07] [TCGA-KIRC] TCGA-KIRC.star_counts.tsv.gz <- https://gdc.xenahubs.net/download/TCGA-KIRC.star_counts.tsv.gz
+[2026-12-24 03:39:30]   OK status=downloaded size=71515022 samples=610 features=60660
+[2026-12-24 03:39:30] [TCGA-KIRC] TCGA-KIRC.star_fpkm-uq.tsv.gz <- https://gdc.xenahubs.net/download/TCGA-KIRC.star_fpkm-uq.tsv.gz
+[2026-12-24 03:40:07]   OK status=downloaded size=167156275 samples=610 features=60660
+[2026-12-24 03:40:07] [TCGA-KIRC] HiSeqV2.gz <- https://tcga.xenahubs.net/download/TCGA.KIRC.sampleMap/HiSeqV2.gz
+[2026-12-24 03:40:30]   OK status=downloaded size=32349770 samples=606 features=20530
+[2026-12-24 03:40:30] [TCGA-KIRC] KIRC_clinicalMatrix.tsv <- https://tcga.xenahubs.net/download/TCGA.KIRC.sampleMap/KIRC_clinicalMatrix
+[2026-12-24 03:40:30]   OK status=open_existing size=783851 samples=945 features=112
+[2026-12-24 03:40:30] [TCGA-KIRC] KIRC_survival.txt <- https://tcga.xenahubs.net/download/survival/KIRC_survival.txt
+[2026-12-24 03:40:30]   OK status=open_existing size=49378 samples=944 features=11
+[2026-12-24 03:40:30] [TCGA-KIRC] TCGA-KIRC.clinical.tsv.gz <- https://gdc.xenahubs.net/download/TCGA-KIRC.clinical.tsv.gz
+[2026-12-24 03:40:33]   OK status=downloaded size=156680 samples=950 features=90
+[2026-12-24 03:40:33] [TCGA-KIRC] TCGA-KIRC.survival.tsv.gz <- https://gdc.xenahubs.net/download/TCGA-KIRC.survival.tsv.gz
+[2026-12-24 03:40:35]   OK status=downloaded size=6404 samples=944 features=4
+[2026-12-24 03:40:35]   counts ∩ clinical samples = 0
+[2026-12-24 03:40:35]   counts ∩ survival samples = 0
+[2026-12-24 03:40:35] Partial manifest written: D:\KIRC_IJMS\data\raw\bulk\partials\TCGA-KIRC.csv
+[2026-12-24 03:42:10] [TCGA-KIRC] TCGA-KIRC.star_counts.tsv.gz <- https://gdc.xenahubs.net/download/TCGA-KIRC.star_counts.tsv.gz
+[2026-12-24 03:42:16]   OK status=open_existing size=71515022 samples=610 features=60660
+[2026-12-24 03:42:16] [TCGA-KIRC] TCGA-KIRC.star_fpkm-uq.tsv.gz <- https://gdc.xenahubs.net/download/TCGA-KIRC.star_fpkm-uq.tsv.gz
+[2026-12-24 03:42:25]   OK status=open_existing size=167156275 samples=610 features=60660
+[2026-12-24 03:42:25] [TCGA-KIRC] HiSeqV2.gz <- https://tcga.xenahubs.net/download/TCGA.KIRC.sampleMap/HiSeqV2.gz
+[2026-12-24 03:42:27]   OK status=open_existing size=32349770 samples=606 features=20530
+[2026-12-24 03:42:27] [TCGA-KIRC] KIRC_clinicalMatrix.tsv <- https://tcga.xenahubs.net/download/TCGA.KIRC.sampleMap/KIRC_clinicalMatrix
+[2026-12-24 03:42:27]   OK status=open_existing size=783851 samples=945 features=112
+[2026-12-24 03:42:27] [TCGA-KIRC] KIRC_survival.txt <- https://tcga.xenahubs.net/download/survival/KIRC_survival.txt
+[2026-12-24 03:42:27]   OK status=open_existing size=49378 samples=944 features=11
+[2026-12-24 03:42:27] [TCGA-KIRC] TCGA-KIRC.clinical.tsv.gz <- https://gdc.xenahubs.net/download/TCGA-KIRC.clinical.tsv.gz
+[2026-12-24 03:42:27]   OK status=open_existing size=156680 samples=950 features=90
+[2026-12-24 03:42:27] [TCGA-KIRC] TCGA-KIRC.survival.tsv.gz <- https://gdc.xenahubs.net/download/TCGA-KIRC.survival.tsv.gz
+[2026-12-24 03:42:27]   OK status=open_existing size=6404 samples=944 features=4
+[2026-12-24 03:42:27]   counts ∩ gdc clinical = 606
+[2026-12-24 03:42:27]   counts ∩ gdc survival = 601
+[2026-12-24 03:42:27]   counts ∩ tcga clinical = 606
+[2026-12-24 03:42:27]   counts ∩ tcga survival = 606
+[2026-12-24 03:42:27]   HiSeqV2 ∩ tcga clinical = 606
+[2026-12-24 03:42:27]   HiSeqV2 ∩ tcga survival = 606
+[2026-12-24 03:42:27]   FPKM-UQ ∩ counts = 606
+[2026-12-24 03:42:27] Partial manifest written: D:\KIRC_IJMS\data\raw\bulk\partials\TCGA-KIRC.csv

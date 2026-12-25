@@ -1,0 +1,6 @@
+suppressPackageStartupMessages(library(AUCell))
+cat("===== AUCell_calcAUC =====\n")
+fn <- getFromNamespace("AUCell_calcAUC", "AUCell")
+src <- deparse(fn, width.cutoff = 500)
+hits <- grep("nCores|Multicore|register|bplapply|mclapply|foreach|doParallel|lapply|if ?\\(", src)
+cat(paste(src[hits], collapse = "\n"), "\n")

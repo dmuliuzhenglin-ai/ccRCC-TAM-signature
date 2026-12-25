@@ -1,0 +1,5 @@
+suppressPackageStartupMessages(library(survival))
+sc <- read.csv("D:/KIRC_IJMS/results/tables/bulk_emtab1980_risk_survival.csv")
+cx <- coxph(Surv(os_time, OS) ~ risk_score, data = sc)
+cat("coxph names:\n"); print(names(cx))
+cat("\ncoxph internal concordance (C-index):\n"); print(cx$concordance)

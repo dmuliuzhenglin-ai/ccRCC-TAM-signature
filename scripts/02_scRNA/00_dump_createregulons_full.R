@@ -1,0 +1,5 @@
+suppressPackageStartupMessages(library(SCENIC))
+fn <- getFromNamespace("runSCENIC_2_createRegulons", "SCENIC")
+src <- deparse(fn, width.cutoff = 500)
+writeLines(src, "D:/KIRC_IJMS/results/logs/createRegulons_full_dump.R")
+cat("lines:", length(src), "\n")

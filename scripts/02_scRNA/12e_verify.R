@@ -1,0 +1,15 @@
+source("D:/KIRC_IJMS/scripts/common/resource_limits.R")
+library(data.table); library(Matrix)
+x <- readRDS("D:/KIRC_IJMS/results/rds/scrna_donor_pseudobulk.rds")
+cat("counts:", nrow(x$counts), "genes x", ncol(x$counts), "donors\n")
+cat("donor_meta rows:", nrow(x$donor_meta), "\n")
+cat("marker genes:", length(x$marker_genes), "\n")
+cat("threshold:", x$threshold, "\n")
+print(x$donor_meta[, .(dataset, disease, n_cells, n_tam, n_supp,
+                       frac_supp_tam, pb_marker_program)][1:5])
+print(x$donor_meta[, .N, by = .(dataset, disease)])
+de <- fread("D:/KIRC_IJMS/results/tables/scrna_donor_pseudobulk_DE_FDR05.csv")
+mk <- fread("D:/KIRC_IJMS/results/tables/scrna_donor_pseudobulk_supp_marker_DE.csv")
+cat("FDR05 all:", nrow(de), "| marker rows:", nrow(mk),
+    "| marker FDR<0.05:", mk[FDR < 0.05, .N], "\n")
+cat("VERIFY_OK\n")

@@ -1,0 +1,5 @@
+suppressPackageStartupMessages(library(RcisTarget))
+cat("===== .calcEnr_Aprox =====\n")
+print(getAnywhere(".calcEnr_Aprox"))
+cat("\n===== .calcEnr_iCisTarget =====\n")
+print(getAnywhere(".calcEnr_iCisTarget"))

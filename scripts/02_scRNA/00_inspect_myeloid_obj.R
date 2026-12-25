@@ -1,0 +1,13 @@
+suppressPackageStartupMessages(library(Seurat))
+o <- readRDS("D:/KIRC_IJMS/results/rds/myeloid_subclustered.rds")
+cat("class:", class(o), "\n")
+cat("cells:", ncol(o), " genes:", nrow(o), "\n")
+cat("reductions:", names(o@reductions), "\n")
+cat("Idents levels:", paste(levels(o), collapse=", "), "\n")
+cat("\nmeta columns:\n"); print(colnames(o@meta.data))
+cat("\nkey meta head:\n")
+cols <- intersect(c("seurat_clusters","myeloid_annotation","condition","family",
+                    "tam_m2","cuproptosis","patient"), colnames(o@meta.data))
+print(head(o@meta.data[, cols, drop=FALSE], 4))
+cat("\nmyeloid_annotation table:\n"); print(table(o$myeloid_annotation))
+cat("\ncondition table:\n"); print(table(o$condition))

@@ -1,0 +1,8 @@
+[2026-12-24 03:49:49] [E-MTAB-1980] E-MTAB-1980.idf.txt <- https://ftp.ebi.ac.uk/pub/databases/arrayexpress/data/experiment/MTAB/E-MTAB-1980/E-MTAB-1980.idf.txt
+[2026-12-24 03:49:50] [E-MTAB-1980] E-MTAB-1980.sdrf.txt <- https://ftp.ebi.ac.uk/pub/databases/arrayexpress/data/experiment/MTAB/E-MTAB-1980/E-MTAB-1980.sdrf.txt
+[2026-12-24 03:49:52] [E-MTAB-1980] E-MTAB-1980.processed.1.zip <- https://ftp.ebi.ac.uk/pub/databases/arrayexpress/data/experiment/MTAB/E-MTAB-1980/E-MTAB-1980.processed.1.zip
+[2026-12-24 03:50:39] [GSE29609] GSE29609_series_matrix.txt.gz <- https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29609/matrix/GSE29609_series_matrix.txt.gz
+[2026-12-24 03:50:46] [GSE29609] GPL1708_family.soft.txt <- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1708&targ=self&form=text&view=full
+[2026-12-24 03:50:53] [GSE167573] GSE167573_series_matrix.txt.gz <- https://ftp.ncbi.nlm.nih.gov/geo/series/GSE167nnn/GSE167573/matrix/GSE167573_series_matrix.txt.gz
+[2026-12-24 03:50:57] [GSE167573] GSE167573_Processed_normalized_count_matrix.txt.gz <- https://ftp.ncbi.nlm.nih.gov/geo/series/GSE167nnn/GSE167573/suppl/GSE167573_Processed_normalized_count_matrix.txt.gz
+[2026-12-24 03:51:05] Partial manifest written: D:\KIRC_IJMS\data\raw\bulk\partials\external.csv
