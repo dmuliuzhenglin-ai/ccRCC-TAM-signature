@@ -1,0 +1,3 @@
+"metric","value","p_value","note"
+"Benefit_AUC",0.561591143634487,0.0779093242636742,"Wilcoxon-based AUC; >0.5 = higher score in responders"
+"ORR_AUC",0.48583484026522,0.860168941562709,"Wilcoxon-based AUC; >0.5 = higher score in responders"

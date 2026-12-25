@@ -1,0 +1,3 @@
+"cohort","n","events","n_high","n_low","logrank_p","AUC_1y","AUC_3y","AUC_5y","C_index","time_unit","note"
+"GSE29609",39,17,20,19,0.245950489092862,0.401785714285714,0.35076427996782,0.256409149017033,0.631465517241379,"months","direction reported; n=39 low weight, not a veto"
+"GSE167573",56,10,28,27,0.0399568502790212,0.62609683484801,0.729052954018259,0.469464201558097,0.706840390879479,"months","TFE3-translocation RCC; exploratory only, NOT ccRCC. 56 tumours had known OS (46 alive, 10 deaths); one censored tumour lacked follow-up time and the KM/C-index fit used 55 tumours."
