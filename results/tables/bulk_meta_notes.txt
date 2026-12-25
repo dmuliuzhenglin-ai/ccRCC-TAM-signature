@@ -1,0 +1,108 @@
+ccRCC 12-gene M2 signature — multi-cohort OS meta-analysis notes
+Generated: 2026-12-25. Serial execution, 2 threads, memory guard. Main manuscript not modified.
+
+================================================================================
+1. New independent cohort attempts (time-boxed, no forced estimates)
+================================================================================
+Public-record sources checked: NCBI eutils esearch/esummary (db=gds), GEO FTP
+supplementary and matrix directory indexes, PMC/PMID companion-paper records.
+Per-sample OS time + death status was required; no event number was imputed.
+
+GSE73731 (265 ccRCC, GPL570 Affymetrix U133 Plus 2.0; companion PMID 28779136,
+Sci Rep 2017) — NOT INCLUDED.
+- GEO supplementary directory contains only GSE73731_RAW.tar (1.3 GB CEL raw files)
+  and filelist.txt; no processed expression matrix and no clinical/OS table.
+- Series matrix / family soft were not reachable (repeated TLS handshake timeout);
+  esummary record summary carries no OS time or status column.
+- Companion-paper supplementary material was not reachable under the current
+  network restrictions (PMC idconv 429 / connection timeout). Per-sample OS
+  follow-up and death event count could not be verified; cohort excluded rather
+  than estimated from an unverifiable source.
+
+GSE40435 (202 = 101 ccRCC tumor + 101 paired adjacent non-tumor, GPL10558
+Illumina HT-12 v4; companion PMID 23526956, PLoS One 2013) — NOT INCLUDED.
+- GEO supplementary: GSE40435_non_normalized.txt.gz (33 MB expression) and
+  GSE40435_RAW.tar (26 MB); no clinical/OS table. Tumor/normal split and OS
+  follow-up are not encoded in the GEO record.
+- Companion-paper supplementary material was not reachable (PMC 429/timeout);
+  the abstract reports an 89-case K2 survival summary only, without per-patient
+  follow-up. OS time/status and event count could not be verified; excluded.
+
+GSE254566 (91 ccRCC, GPL16791 RNA-seq; companion PMID 38810179) — NOT INCLUDED.
+- Primary endpoint is DFS; OS is a secondary endpoint. GEO deposits raw counts
+  and logCPM only, with no OS table; per-sample OS was not directly obtainable.
+
+No large expression matrix was downloaded for these attempts.
+
+================================================================================
+2. Cohorts included in the meta-analysis (locked per-cohort risk/survival tables)
+================================================================================
+Estimates: bulk_meta_cohort_estimates.csv. Estimator per cohort: univariate Cox
+model Surv(OS time, death) ~ high-risk group (high vs low); group defined by the
+saved cohort split, or by median risk score where no saved group exists.
+yi = model coefficient (log HR), vi = coefficient SE squared.
+
+cohort        platform                                  ccRCC  n    events  high  low   HR (95% CI)           p
+TCGA-KIRC     RNA-seq (Illumina HiSeq)                   yes   532  175    266   266  3.453 (2.469-4.828)   4.42e-13
+E-MTAB-1980   Agilent microarray                        yes   101   23     51    50  5.459 (1.856-16.060)  0.00205
+GSE29609      Agilent GPL1708 4x44K                      yes    39   17     20    19  0.566 (0.214-1.499)   0.252
+GSE167573     RNA-seq HiSeq 4000 (GPL20795)              no     55   10     28    27  6.628 (0.831-52.847)  0.0742
+
+Notes:
+- GSE29609 direction is reversed in this small cohort (high-risk score = lower
+  hazard); low weight, retained in the primary analysis and removed in a
+  sensitivity analysis.
+- GSE167573 is a TFE3-translocation RCC cohort, NOT ccRCC; exploratory only.
+
+================================================================================
+3. Pooled random-effects results (REML, metafor 5.0-1)
+================================================================================
+Results: bulk_meta_overall.csv.
+
+Overall (k=4):
+  pooled HR 2.647 (95% CI 0.884-7.925), p = 0.0818
+  tau^2 = 0.928, I^2 = 81.5%, Q = 13.67, Q p = 0.00339
+
+Sensitivity 1 — ccRCC only (drop non-ccRCC GSE167573), k=3:
+  pooled HR 2.236 (95% CI 0.610-8.195), p = 0.225
+  tau^2 = 1.136, I^2 = 87.9%, Q p = 0.00141
+
+Sensitivity 2 — drop direction-reversed GSE29609, k=3:
+  pooled HR 3.646 (95% CI 2.657-5.004), p = 1.14e-15
+  tau^2 = 0.000, I^2 = 0.0%, Q p = 0.620
+
+Interpretation: the pooled high-vs-low OS HR is above 1 in all three models, but
+the overall CI crosses 1 and between-cohort heterogeneity is high. The signal
+is driven mainly by TCGA-KIRC and E-MTAB-1980; removing the reversed-direction
+small cohort (GSE29609) leaves a significant, homogeneous positive association,
+whereas removing the non-ccRCC exploratory cohort leaves a non-significant but
+still >1 estimate with wide uncertainty.
+
+================================================================================
+4. Publication bias checks
+================================================================================
+- Egger regression test (regtest, predictor = standard error): z = 0.370,
+  p = 0.711.
+- Begg rank correlation test (Kendall tau): tau = -0.333, p = 0.750.
+- Funnel plot: Fig_meta_funnel.pdf / .png.
+
+Caveat: only k=4 cohorts are available; both tests have very low power. No strong
+evidence of small-study asymmetry was detected, but publication bias cannot be
+ruled out with this number of studies.
+
+================================================================================
+5. Scope, constraints and guard execution
+================================================================================
+- Estimates are univariate high-vs-low group Cox contrasts; they are not
+  adjusted for age, sex, stage or other clinical covariates.
+- Per-cohort n and event counts come from the locked risk/survival tables; no
+  event count was fabricated. GSE167573 evaluable samples drop rows with
+  missing OS time/status (55 evaluable, 10 events).
+- Execution was serial; BLAS/OpenMP/OMP threads pinned to 2; data.table
+  threads = 2. Free physical memory was ~5.0-7.0 GB at each cohort checkpoint;
+  the <3 GB write-and-backoff guard was not triggered. A checkpoint RDS
+  (bulk_meta_cohort_ckpt.rds) was written after each cohort; final object
+  bulk_meta_analysis.rds.
+- No other running R process (SCENIC) was interrupted; no main-manuscript file
+  was edited.
+- Reproducible script: scripts/03_bulk/24_bulk_meta_analysis.R.

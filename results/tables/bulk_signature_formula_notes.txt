@@ -1,0 +1,25 @@
+Bulk cuproptosis-associated signature - selected main model M2 (biology-focused universe)
+seed: 20261224 | TCGA modeling cohort: 532 samples | OS events: 175 | 12 genes, anchor: DLAT
+
+Risk score formula (fixed coefficients; TCGA tumor reference scaling):
+  z_i = (expr_i - mean_TCGA_i) / sd_TCGA_i; missing genes in a cohort contribute z=0
+  risk_score = +0.2062*z_LUCAT1 + +0.1978*z_MT1G + +0.1530*z_XCL1 + +0.1493*z_AURKB + +0.1226*z_HJURP + +0.0386*z_TROAP + -0.0510*z_TPSB2 + -0.1004*z_DLAT + -0.1035*z_DPEP1 + -0.1062*z_SLC6A3 + -0.1491*z_ALDOB + -0.2600*z_LILRA4
+
+Reference scaling means/SDs are stored in bulk_signature_M2.rds$ref_scale;
+external cohorts are normalized with these TCGA reference mean/SD.
+Coefficient table: results/tables/bulk_signature_coef.csv
+
+Key limitations (honest reporting):
+1. Only LUCAT1 and LILRA4 reach multivariable Cox FDR<0.05; the retained anchor DLAT is
+   protective in univariate Cox but its multivariable coefficient is NS (FDR~0.41).
+2. E-MTAB-1980 (independent ccRCC, n=101, events=23): C-index 0.745, KM p=0.00054, high=worse.
+3. GSE29609 (n=39, low weight, not a veto): direction inverted, high risk = better, HR~0.15, KM p=0.246.
+4. GSE167573 is TFE3-translocation RCC (non-ccRCC), exploratory/secondary only.
+5. No local GDSC expression/IC50 training matrix; predicted IC50 was NOT computed. Drug-target
+   columns are expression-proxy associations only.
+6. TIDE-like dysfunction/exclusion scores use public marker sets and are NOT the official TIDE web score.
+7. Braun CM-025: Benefit AUC=0.562 (p=0.078), ORR AUC=0.486 (p=0.860) -> no responder discrimination.
+   Nivolumab-arm PFS/OS HR~1.00/1.05, NS; a weak prognostic trend appears in everolimus/overall arms
+   (PFS everolimus HR=1.094 p=0.008; OS overall HR=1.055 p=0.015), not an ICB-response signal. Frame as
+   immune-state/outcome correlation, not response prediction.
+8. M1 (22 genes) and M3 (5 genes) are retained as sensitivity analysis in bulk_model_comparison.rds/csv.

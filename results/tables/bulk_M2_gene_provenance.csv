@@ -1,0 +1,13 @@
+gene,in_candidate_pool,is_anchor,cuproptosis_relation,evidence,source_cluster,M2_coef,M2_HR
+LUCAT1,YES,NO,niche_marker,suppressive_TAM_marker,TAM:16,0.206152606737689,1.22894073432203
+MT1G,YES,NO,epithelial_tumor_DEG,epithelial_tumor_vs_normal_DEG,Epithelial:Tumor_vs_Normal,0.197839819677224,1.21876715566902
+XCL1,YES,NO,high_cupro_niche_marker,suppressive_CD8_marker,CD8:0,0.152988904347179,1.16531204897308
+AURKB,YES,NO,high_cupro_niche_marker,suppressive_CD8_marker;suppressive_TAM_marker,CD8:5;TAM:17,0.149324585940204,1.16104978849112
+HJURP,YES,NO,high_cupro_niche_marker,suppressive_TAM_marker,TAM:17,0.12261779925208,1.1304522786638
+TROAP,YES,NO,high_cupro_niche_marker,suppressive_CD8_marker;suppressive_TAM_marker,CD8:5;TAM:17,0.0386268495332786,1.03938256518938
+TPSB2,YES,NO,niche_marker,suppressive_CD8_marker,CD8:14,-0.0509856282420778,0.950292327805578
+DLAT,YES,YES,lipoylated_TCA_execution,anchor_lipoylated_TCA_execution,,-0.100370787966822,0.90450197740194
+DPEP1,YES,NO,high_cupro_niche_marker,suppressive_TAM_marker;suppressive_CD8_marker,TAM:11;CD8:9,-0.103478426561259,0.901695475204124
+SLC6A3,YES,NO,high_cupro_niche_marker,suppressive_CAF_marker;suppressive_TAM_marker,CAF:3;TAM:10,-0.106233786849828,0.899214398998485
+ALDOB,YES,NO,epithelial_tumor_DEG,epithelial_tumor_vs_normal_DEG,Epithelial:Tumor_vs_Normal,-0.149088099206045,0.861493214687406
+LILRA4,YES,NO,niche_marker,suppressive_TAM_marker,TAM:19,-0.260006845751786,0.771046307393863

@@ -1,0 +1,23 @@
+Selected main model: M2 (biology-focused universe, LASSO Cox)
+Seed: 20261224; training n=532, events=175.
+
+Standardization: z_i = (expr_i - mean_TCGA_i) / sd_TCGA_i, computed on the TCGA
+training reference; genes absent in a test cohort are set to z=0.
+
+Risk score (linear predictor, M2):
+  RS = 0.2062*z_LUCAT1 + 0.1978*z_MT1G + 0.1530*z_XCL1 + 0.1493*z_AURKB + 0.1226*z_HJURP + 0.0386*z_TROAP + -0.0510*z_TPSB2 + -0.1004*z_DLAT + -0.1035*z_DPEP1 + -0.1062*z_SLC6A3 + -0.1491*z_ALDOB + -0.2600*z_LILRA4
+
+Higher RS = higher predicted risk (worse survival).
+Positive coefficient genes: LUCAT1, MT1G, XCL1, AURKB, HJURP, TROAP
+Negative coefficient genes: TPSB2, DLAT, DPEP1, SLC6A3, ALDOB, LILRA4
+Cuproptosis anchor retained: DLAT
+
+Selection rule trace:
+1. GSE29609 (n=39) reported only, not a veto; GSE167573 TFE3 non-ccRCC excluded; Braun excluded.
+2. E-MTAB-1980 direction check: M1 C-index 0.712, M2 0.745, M3 0.682 all >0.5 (high=worse), all pass.
+3. Tiebreak: anchor>=1 > fewer genes > higher bootstrap frequency > better TCGA fit.
+   Only M2 retains an anchor (DLAT); it also has the best E-MTAB C-index and the only
+   significant E-MTAB KM (p=0.00054). M2 selected.
+
+Caveats: GSE29609 direction inverted in all models (low-weight cohort); GSE167573 null;
+Braun response AUC ~0.5, no model predicts ICB response.

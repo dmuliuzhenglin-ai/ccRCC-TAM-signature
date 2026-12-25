@@ -1,0 +1,17 @@
+"file","open","detail","size_kb"
+"bulk_braun.rds",TRUE,"expr,meta,seed",67499.5
+"bulk_emtab1980.rds",TRUE,"expr,meta,seed",14547.7
+"bulk_emtab1980_survival.rds",TRUE,"score,summary,model,seed",2.1
+"bulk_external_validation.rds",TRUE,"gse29609,gse167573,emtab1980,summary,model,seed",3.3
+"bulk_gse167573.rds",TRUE,"expr,meta,seed",6611.6
+"bulk_gse29609.rds",TRUE,"expr,meta,probe2sym,seed",5360.2
+"bulk_hub_validation.rds",TRUE,"hub,km,model,seed",2.5
+"bulk_immune_drug_braun.rds",TRUE,"tide_proxy,tide_cor,immune_assoc,checkpoint_cor,drug_targets,drug_assoc,braun_meta,braun_response_auc,note,model,seed",72.7
+"bulk_model_comparison.rds",TRUE,"comparison,models",3.1
+"bulk_risk_stratification.rds",TRUE,"score,km,roc,cox_uni,cox_multi,nomogram,calibration,dca,cox_df,gene_mat,model,seed",85.1
+"bulk_signature.rds",TRUE,"coef,ref_scale,cv,candidates,lasso_genes,univariate,layers,gate_fdr,n_samples,n_events,seed",212.3
+"bulk_signature_M2.rds",TRUE,"tag,coef,ref_scale,cv,lasso_genes,candidates,univariate,n_samples,n_events,seed",27.9
+"bulk_signature_M3.rds",TRUE,"tag,coef,ref_scale,cv,lasso_genes,candidates,univariate,n_samples,n_events,seed,selection_freq",10.3
+"bulk_tcga_immune.rds",TRUE,"immune_scores,sets,cox_os,cox_dss,cox_pfi,note,seed",2379.7
+"bulk_tcga_preprocess.rds",TRUE,"counts,fpkm,log2expr,hiseq_log2,meta,seed",290486.5
+"bulk_wgcna.rds",TRUE,"net,moduleColors,MEs,traits,power,datExpr_dim,module_trait,seed",318.9

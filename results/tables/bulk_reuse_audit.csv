@@ -1,0 +1,7 @@
+"object","status","detail"
+"bulk_tcga_preprocess","OK","counts 36215x606; fpkm 36215x606; log2expr 36215x606; meta rows 606; tumor 534; normal 72; OS-available 606"
+"bulk_tcga_immune","OK","immune_scores 606x18; cox_os rows 15223; cox_dss 15223; cox_pfi 15223; sets 13"
+"bulk_wgcna","OK","datExpr dims 534x6000; modules 11; MEs 534x11; power 9; module_trait rows 121"
+"bulk_external_validation","OK","gse29609(39x4) | gse167573(77x4) | emtab1980(101x2) | summary(2x11) | seed(numeric)"
+"bulk_braun","OK","expr(43891x311) | meta(311x123) | seed(length 1)"
+"bulk_immune_drug_braun","OK","tide_proxy(534x4) | drug_targets(length 10) | seed(length 1)"
